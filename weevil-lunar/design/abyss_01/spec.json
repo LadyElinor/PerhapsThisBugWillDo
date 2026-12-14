@@ -1,0 +1,36 @@
+{
+  "parent": "b2ebc297a90e113ee1811bba02e015a89881d4a3",
+  "study": "Abyss 01 — parked design screens, no new travel claim",
+  "common": "60 kg x 1.3 Earth, 36 prior COM / slope combinations, 300 N cap, 40 mm projected support margin, friction pyramid mu 0.5. Nominal then each single contact unavailable. No deployment credit in a sudden fault. Compare only parked equilibria.",
+  "wheel": "Replay 190 mm stance and original brake/hold controls. Ideal positive locks before outage, bidirectional ratings 43.2 Nm incl self weight allowance. Check hip pitch alone, knee alone, both; all with unpowered yaw bracket and 3 Nm axle brakes. Also test any one lock lost with one contact gone. Free hinges granted optimistic gravity cancellation. 12 locks at 0.3 kg target each incl actuation/mount. No lock engagement inferred.",
+  "rocker": "Same short footprint, y per side idealized constant 430 mm. Massless free bogie pin halfway between middle and rear at z=110 mm; passive rocker differential equal side pitching moments about x=0 z=220 mm. Planar parked statics. Check loss before rockers move into stops. Separately linear small-angle kinematics for individual +/-30 mm ledges, compare rigid residual.",
+  "shoe": "Distinct deployable parked supports only. Forward pair + centered rear tripod, four, six, eight pads. Two side rows at +/-Y spanning +/-X for even counts. Identical vertical springs, 50 mm available compression after deployment, 20 N minimum per intended survivor. Linearized body settling plane, unilateral pads, shear proportional to normal, evaluate actual height moments and plane projection; no buoyancy, suction or traction credit. Assume wheels offloaded after transfer. 0.65 kg target per complete support plus 0.4 kg common linkage; add to 51.615, no removed equipment. 90 mm pads with >=20 mm spacing; compare mean pressure only. Limit settled plane tilt to 5 deg.",
+  "seed": 1712,
+  "x_mm": [
+    200,
+    230,
+    260,
+    290
+  ],
+  "y_mm": [
+    120,
+    150,
+    180,
+    210
+  ],
+  "k_N_mm": [
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "counts": [
+    3,
+    4,
+    6,
+    8
+  ],
+  "selection": "Show fixed comparisons at X260 Y180 k8. Seeded discrete evolution on 3/4/6/8, X,Y,k. Start fixed plus 12 random; 6 rounds select 4 elites, mutate one coordinate per child (12 children), retain all visited. Rank by reserve compliance, fewer rejected fractions (flat and individual +/-10 mm equally by case), lower worst required normal, then lighter. Freeze winner before challenge. Reuse 36 environments; hold back paired opposite +/-15 mm diagonals and individual +/-20 mm irregularities from fitness. No retuning after challenge. Conditional results, not reliability.",
+  "checks": "Check full equilibrium and limits on accepted allocations; confirm replay counts, flat symmetry and missing-contact failures. Save summaries, search trace, counterexamples, source hashes. All hardware releases false."
+}
