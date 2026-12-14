@@ -1,0 +1,282 @@
+{
+  "costs": {
+    "guide_base": {
+      "allocated_kg": 56.775,
+      "headroom_after_reserve_kg": 0.225
+    },
+    "eight": {
+      "allocated_kg": 69.217,
+      "headroom_after_reserve_kg": -12.217
+    },
+    "six_rollers": {
+      "allocated_kg": 59.775,
+      "headroom_after_reserve_kg": -2.775
+    },
+    "four_rollers": {
+      "allocated_kg": 47.733,
+      "headroom_after_reserve_kg": 9.267
+    },
+    "wheels": {
+      "allocated_kg": 60.075,
+      "headroom_after_reserve_kg": -3.075
+    },
+    "wheels_rigid_yaw": {
+      "allocated_kg": 51.615,
+      "headroom_after_reserve_kg": 5.385
+    }
+  },
+  "wheel_followup": {
+    "240": {
+      "max_ground_arm_mm": 424.1875,
+      "arm_ok": false,
+      "joint_deg": [
+        0.0,
+        10.4094,
+        94.6169
+      ],
+      "cases": {
+        "braked_nominal": {
+          "P": 36,
+          "M": 0,
+          "W": 0
+        },
+        "free_nominal": {
+          "P": 12,
+          "M": 0,
+          "W": 24
+        },
+        "braked_loss": {
+          "P": 216,
+          "M": 0,
+          "W": 0
+        },
+        "free_loss": {
+          "P": 72,
+          "M": 0,
+          "W": 144
+        }
+      }
+    },
+    "190": {
+      "max_ground_arm_mm": 395.1056,
+      "arm_ok": true,
+      "joint_deg": [
+        0.0,
+        16.2875,
+        101.5628
+      ],
+      "cases": {
+        "braked_nominal": {
+          "P": 36,
+          "M": 0,
+          "W": 0
+        },
+        "free_nominal": {
+          "P": 12,
+          "M": 0,
+          "W": 24
+        },
+        "no_joint_hold_nominal": {
+          "P": 0,
+          "M": 0,
+          "W": 36
+        },
+        "open_nominal": {
+          "P": 216,
+          "M": 0,
+          "W": 0
+        },
+        "braked_loss": {
+          "P": 216,
+          "M": 0,
+          "W": 0
+        },
+        "free_loss": {
+          "P": 72,
+          "M": 0,
+          "W": 144
+        },
+        "no_joint_hold_loss": {
+          "P": 0,
+          "M": 0,
+          "W": 216
+        },
+        "open_loss": {
+          "P": 1080,
+          "M": 0,
+          "W": 0
+        }
+      }
+    }
+  },
+  "statics": {
+    "reference": {
+      "poses": 30,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": 153.6525,
+      "nominal": {
+        "P": 1080,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 2475,
+        "M": 1696,
+        "W": 1229
+      },
+      "roller_loss": {
+        "P": 0,
+        "M": 0,
+        "W": 0
+      }
+    },
+    "eight": {
+      "poses": 40,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": -31.4286,
+      "nominal": {
+        "P": 1440,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 9967,
+        "M": 104,
+        "W": 9
+      },
+      "roller_loss": {
+        "P": 0,
+        "M": 0,
+        "W": 0
+      }
+    },
+    "six_fixed": {
+      "poses": 30,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": 153.6525,
+      "nominal": {
+        "P": 1080,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 4320,
+        "M": 0,
+        "W": 1080
+      },
+      "roller_loss": {
+        "P": 4314,
+        "M": 0,
+        "W": 6
+      }
+    },
+    "six_variable": {
+      "poses": 30,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": 153.6525,
+      "nominal": {
+        "P": 1080,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 5400,
+        "M": 0,
+        "W": 0
+      },
+      "roller_loss": {
+        "P": 4320,
+        "M": 0,
+        "W": 0
+      }
+    },
+    "four_fixed": {
+      "poses": 20,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": 520.0,
+      "nominal": {
+        "P": 358,
+        "M": 0,
+        "W": 362
+      },
+      "limb_loss": {
+        "P": 0,
+        "M": 0,
+        "W": 2160
+      },
+      "roller_loss": {
+        "P": 1442,
+        "M": 120,
+        "W": 1318
+      }
+    },
+    "four_variable": {
+      "poses": 20,
+      "max_ankle_arm_mm": 394.5772,
+      "min_pad_gap_mm": 520.0,
+      "nominal": {
+        "P": 720,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 1082,
+        "M": 0,
+        "W": 1078
+      },
+      "roller_loss": {
+        "P": 2554,
+        "M": 120,
+        "W": 206
+      }
+    },
+    "braked": {
+      "poses": 1,
+      "max_ankle_arm_mm": 382.965,
+      "min_pad_gap_mm": null,
+      "nominal": {
+        "P": 36,
+        "M": 0,
+        "W": 0
+      },
+      "limb_loss": {
+        "P": 216,
+        "M": 0,
+        "W": 0
+      },
+      "roller_loss": {
+        "P": 0,
+        "M": 0,
+        "W": 0
+      }
+    },
+    "free": {
+      "poses": 1,
+      "max_ankle_arm_mm": 382.965,
+      "min_pad_gap_mm": null,
+      "nominal": {
+        "P": 12,
+        "M": 0,
+        "W": 24
+      },
+      "limb_loss": {
+        "P": 72,
+        "M": 0,
+        "W": 144
+      },
+      "roller_loss": {
+        "P": 0,
+        "M": 0,
+        "W": 0
+      }
+    }
+  },
+  "hardware_release": false,
+  "sha256": {
+    "mobility_trade.py": "0468868a32f1f19fb114756d1bddd2b3f32f5b17fa9f1eff06f4b672182eed08",
+    "spec.json": "f86f660cc3d3cb54a4a716a9c6e2fc3c74eb2aa75694be5ffed1a96f3118939d",
+    "followup.json": "4c30c266351e636b00b4a9c00534a2cb6195c5147c730acc1c8728aacb5e13e1",
+    "diagnostics.csv": "c85d5188938842d41564c4dab0c97d6f78f3218abae4c40e42e53118743a0d66",
+    "cases.csv": "08ab6f46467fa58deb450ca529d0035b9a88409dcd3dd9093b475162e451fb43"
+  }
+}

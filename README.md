@@ -10,6 +10,10 @@ is a separate research track; its traction gains do not qualify this rover.
 
 The [COTS-1.2-G landing guide candidate](weevil-lunar/design/cots_v1_2/README.md) models the 25 mm stroke and budgets 56.775 kg. It is a packaging study only. The [preloaded roller alternative](weevil-lunar/design/support_pair_01/README.md) still fails 1,080 leg-loss cases and the reserve requirement; it is rejected.
 
+## Mobility alternatives · exploratory branch
+
+[Compare eight legs, roller-supported walkers and six wheel limbs](weevil-lunar/design/mobility_01/README.md). Short wheel limbs pass the sampled parked loss cases with joint support, but fail without joint holding torque. No replacement design adopted.
+
 ## Start with the current design
 
 - [COTS-1.1 design and unresolved interfaces](weevil-lunar/design/cots_v1_1/README.md)
