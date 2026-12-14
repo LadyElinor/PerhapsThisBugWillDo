@@ -1,0 +1,11 @@
+{
+  "scope": "Exploratory follow-up after initial scores; same cases, not a holdout. Six fixed-yaw braked limbs. The reference 240 mm reach yields a 424.2 mm hip-to-ground arm with the inherited 40 mm allowance. Test one 190 mm stance below sqrt(360^2-300^2) mm, retaining all hip locations, wheel radius and joint limits.",
+  "reach_m": 0.19,
+  "allowance_m": 0.04,
+  "diagnostics": [
+    "For both stances, report longest joint-to-ground arm including allowance. Evaluate static 3 Nm and zero wheel brakes for 36 environments with and without each single wheel contact removed. Keep 20 N minimum on surviving wheels.",
+    "For short stance with joint holding available, independently open each surviving wheel brake with and without one contact removed. Others retain 3 Nm.",
+    "For short stance with wheel brakes still engaged but no pitch or knee holding torque, grant each joint arbitrary self-weight cancellation up to its gravity bound. Fixed yaw remains supported. Infeasibility rules out frictionless unpowered equilibrium within this model; a pass is inconclusive.",
+    "Check heading, case coverage, ground contact moments and joint limits. No recovery or rolling inference. Retain prior scores unchanged."
+  ]
+}
