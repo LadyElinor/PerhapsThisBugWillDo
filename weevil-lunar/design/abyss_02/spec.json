@@ -1,0 +1,84 @@
+{
+  "parent": "86998270292ec714b6f536fa6eeee7c466d6ac80",
+  "id": "Abyss 02",
+  "seed": 171203,
+  "hashes": {
+    "verification/cots/abyss.py": "5142c4c957a06845ab5ba983954615afee6572d5d5712ea91d9ed37c0d068303",
+    "design/abyss_01/run/summary.json": "ffd8383ee533e178fd66b112deb588dc27a5a241596e761b36aded3f34eb1fa8"
+  },
+  "genes": {
+    "length_mm": [
+      620,
+      640,
+      660
+    ],
+    "width_mm": [
+      400,
+      420
+    ],
+    "hip_x_mm": [
+      225,
+      240,
+      260
+    ],
+    "hip_z_mm": [
+      265,
+      280,
+      300
+    ],
+    "layout": [
+      "splayed",
+      "parallel",
+      "fan"
+    ],
+    "reach_mm": [
+      150,
+      170,
+      190
+    ],
+    "coxa_mm": [
+      100,
+      120
+    ],
+    "thigh_mm": [
+      160,
+      180,
+      200
+    ],
+    "shank_mm": [
+      200,
+      220
+    ],
+    "rail": [
+      "solid",
+      "zigzag",
+      "cross",
+      "paired"
+    ],
+    "distal_g": [
+      50,
+      150,
+      200
+    ]
+  },
+  "reference": [
+    620,
+    400,
+    240,
+    300,
+    "splayed",
+    190,
+    120,
+    180,
+    220,
+    "solid",
+    200
+  ],
+  "body": "Rectangular deck (3 mm) with existing equipment envelope minima, y hip = W/2 + 60 mm. Six fixed yaw wheel limbs. End legs toe outward in plan by 30, 0, 45 degrees from lateral respectively; all rolling axes parallel via fixed brackets. Compare parallel, splayed and fan layouts; no new independent limb count. Hip must be >=45 mm from deck end. Retain original COM box and z=310 mm.",
+  "mass": "51.615 kg wheel base + 12 x 300 g primary + 6 x 250 g backup. Replace 1.2 kg by six full sets of 25x25x2 mm tube at actual span + 0.30 kg for ends. Replace 5 kg frame by deck + rails + 0.32 kg for restraints. Each open rail adds 0.15 kg nodes/fasteners. Aluminum 2700 kg/m3. Retain conservative leg gravity proxies. Require <=57 kg.",
+  "structure": "2D Euler-Bernoulli rigid frame under 335.41 N at either end separately, center section clamped, span full deck, available rail 20x40 mm. Open rail 6 bays, chords and verticals 12x6 mm, center spacing 34 mm, diagonals 10x4, paired means alternate crossed bays at double breadth. Solid reference 20x40 mm. E=69 GPa, yield 240 MPa, >=2 against stress and pinned member Euler compression; end movement <=2 mm. No global buckling or out-of-plane claim. Prior tube, shaft and bearing checks, max ground arm including 40 mm allowance <=400 mm; IK and adjacent wheel space.",
+  "search": "Reference + 20 random, 7 rounds of 15 mutations of 5 elites, 1-3 genes changed; seed fixed. Score engineering constraints before energy. Order by number of failed engineering gates, static rejections, then work, mass, gene tuple. Always include one deliberate open-rail control (zigzag, 265 mm hip, 170 mm reach, 160 mm thigh, 200 mm shank, 100 mm coxa, 50 g at knee, otherwise reference) among the initial 20 in place of the first random draw. Rolling proxy 60 kg Earth, 1m, Crr=.04, no grade, 0.05 m/s, 2 joints per leg tracking height, absolute angular work at 15 Nm each and 70% efficiency, no regen. Separately report common 110 W auxiliary and sensitivity 5/30 Nm. No battery range claims. Use 1.3x Earth for statics. Score train nominal 36 flat COM/gravity plus 6 x +/-12mm single shelves at vertical gravity worst +/+ corner, and the four original distal-mass pitch rejections plus the adjacent gravity directions (12 cases). No skipping invalid geometries in counts. Freeze two distinct feasible designs by low work and best rail stiffness among survivors (ties by lower mass then work; work ties by lower mass), or report near misses.",
+  "challenge": "Withheld single +/-25 mm, opposed diagonals +/-18 mm and alternating +/-20mm. Rank independent of challenge. Fully replay all 36 x (nominal, loss, primary fault, loss + surviving primary fault) on level for reference and finalists, plus all those cases for finalists on the alternating +20/-20 pattern. On other held-out height vectors check geometry and 36 nominal cases only. Invalid geometry fails closed. Ground contacts at specified z, vertical wheel center offset 55 mm, body level relative to common plane, patch normals parallel. Gravity projection onto plane for support margin; 20–300 N, L1 mu .5, 3 Nm braked, 43.2 Nm locks with conservative gravity, signed gravity on failed hinge and 20 Nm knee backup. No deployment, movement or flight release.",
+  "energy_path": "Start/end level, one raised and lowered wheel in ID order with return to level between each. Travel work is a standardized actuation index, not inverse dynamics. Report withheld pattern sequence separately.",
+  "stop": "Retain negative results, record every gene set and frozen finalists, compare to old flat verdicts and check all feasible wrenches. No challenge-driven selection or retuning."
+}
