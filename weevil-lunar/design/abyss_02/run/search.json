@@ -1,0 +1,6683 @@
+{
+  "elites": [
+    [
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        200,
+        "solid",
+        150
+      ],
+      [
+        660,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      [
+        640,
+        400,
+        225,
+        265,
+        "fan",
+        170,
+        120,
+        200,
+        200,
+        "zigzag",
+        200
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        640,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        200
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        190,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        300,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        200
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ]
+    ],
+    [
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ]
+    ],
+    [
+      [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        200,
+        "zigzag",
+        150
+      ],
+      [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ]
+    ]
+  ],
+  "visited": [
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "splayed",
+        190,
+        120,
+        180,
+        220,
+        "solid",
+        200
+      ],
+      "kg": 57.372215999999995,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "path",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.2656131316279176,
+        "peak_arm_mm": 405.2998768135571,
+        "drive_J": [
+          56.94860808305655,
+          103.60022424916967,
+          173.57764849833936
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.066668691114021
+      },
+      "invalid": {
+        "wheel1_-12": "arm",
+        "wheel2_-12": "arm",
+        "wheel3_-12": "arm",
+        "wheel4_-12": "arm",
+        "wheel5_-12": "arm",
+        "wheel6_-12": "arm"
+      },
+      "rejected": 0,
+      "solved": 54,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        265,
+        "splayed",
+        170,
+        100,
+        160,
+        200,
+        "zigzag",
+        50
+      ],
+      "kg": 55.530597386548024,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.6382156556274925,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.61005468305351,
+          111.58456404916056,
+          189.5463280983211
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.5279730262094455
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        660,
+        420,
+        225,
+        280,
+        "splayed",
+        170,
+        120,
+        180,
+        200,
+        "solid",
+        200
+      ],
+      "kg": 57.72192,
+      "frame_kg": 5.41652,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.4256,
+        "mm": 0.5459074382296871,
+        "stress_MPa": 20.75350591616992,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.2098228360485628,
+        "peak_arm_mm": 377.8816360798557,
+        "drive_J": [
+          56.55010597177545,
+          102.40471791532636,
+          171.1866358306527
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.231461309924204
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.67467524508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        265,
+        "splayed",
+        150,
+        120,
+        160,
+        200,
+        "solid",
+        200
+      ],
+      "kg": 57.353424000000004,
+      "frame_kg": 5.10764,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.509478683107951,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.69050487934251,
+          108.82591463802753,
+          184.02902927605507
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.659088598405605
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        280,
+        "parallel",
+        190,
+        100,
+        180,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.69065338654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.313032596734544,
+        "peak_arm_mm": 388.3733629312092,
+        "drive_J": [
+          57.2873185481039,
+          104.61635564431167,
+          175.60991128862335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.115455849894982
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.96797955203445,
+      "frame_kg": 3.662579552034448,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.6020897760172242,
+        "mm": 4.344619352208634,
+        "stress_MPa": 176.26260902804427,
+        "euler": 4.560367199891282
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        200,
+        "solid",
+        150
+      ],
+      "kg": 57.312599999999996,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.322083847437791,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          57.35197033884136,
+          104.8103110165241,
+          175.9978220330482
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.6017432016322175
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        265,
+        "fan",
+        170,
+        120,
+        200,
+        200,
+        "zigzag",
+        200
+      ],
+      "kg": 55.79390724508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8068343000849323,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          53.671616429178094,
+          93.76924928753428,
+          153.91569857506855
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.548738863608946
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        280,
+        "fan",
+        150,
+        120,
+        180,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 55.939000090177856,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.0853207686792734,
+        "peak_arm_mm": 368.27427556846425,
+        "drive_J": [
+          55.66080549056624,
+          99.73681647169872,
+          165.85083294339745
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.873500541073673
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "solid",
+        50
+      ],
+      "kg": 57.353424000000004,
+      "frame_kg": 5.10764,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "parallel",
+        170,
+        120,
+        200,
+        200,
+        "solid",
+        150
+      ],
+      "kg": 57.523416,
+      "frame_kg": 5.1584,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8068343000849323,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          53.671616429178094,
+          93.76924928753428,
+          153.91569857506855
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.548738863608946
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        280,
+        "splayed",
+        150,
+        100,
+        160,
+        200,
+        "solid",
+        200
+      ],
+      "kg": 57.193368,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.6519638724560943,
+        "peak_arm_mm": 368.27427556846425,
+        "drive_J": [
+          59.708256231829246,
+          111.87916869548775,
+          190.13553739097546
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.888384920992188
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "parallel",
+        170,
+        120,
+        200,
+        200,
+        "zigzag",
+        200
+      ],
+      "kg": 55.79390724508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8068343000849323,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          53.671616429178094,
+          93.76924928753428,
+          153.91569857506855
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.548738863608946
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        280,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.64982938654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1563891187702726,
+        "peak_arm_mm": 368.27427556846425,
+        "drive_J": [
+          56.16843656264481,
+          101.25970968793442,
+          168.89661937586885
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.824598830216381
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        420,
+        240,
+        300,
+        "parallel",
+        170,
+        120,
+        200,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 56.10229609017786,
+      "frame_kg": 3.6776640901778577,
+      "tube_kg": 1.909632,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.861736828976686,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.06377734983348,
+          94.94573204950042,
+          156.26866409900083
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.5955886086303686
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "splayed",
+        150,
+        100,
+        200,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.96797955203445,
+      "frame_kg": 3.662579552034449,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.6020897760172247,
+        "mm": 1.571056786605906,
+        "stress_MPa": 50.48532324094613,
+        "euler": 4.542974147910602
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.9441252523928645,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          54.65226608852046,
+          96.71119826556139,
+          159.79959653112277
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.0295871144772395
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        420,
+        240,
+        265,
+        "parallel",
+        190,
+        120,
+        180,
+        220,
+        "zigzag",
+        200
+      ],
+      "kg": 55.89758724508893,
+      "frame_kg": 3.5325712450889286,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.18768662755922,
+        "peak_arm_mm": 375.9002828221495,
+        "drive_J": [
+          56.39199019685157,
+          101.93037059055473,
+          170.23794118110945
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.560874314036406
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        660,
+        420,
+        225,
+        265,
+        "splayed",
+        170,
+        100,
+        200,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 56.13451555203444,
+      "frame_kg": 3.7694995520344494,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.6020897760172247,
+        "mm": 1.571056786605906,
+        "stress_MPa": 50.48532324094613,
+        "euler": 4.542974147910602
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8509968439773496,
+        "peak_arm_mm": 365.00615378789377,
+        "drive_J": [
+          53.98706317126678,
+          94.71558951380035,
+          155.80837902760072
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.12554599696576
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        280,
+        "parallel",
+        190,
+        120,
+        180,
+        220,
+        "solid",
+        50
+      ],
+      "kg": 57.523416,
+      "frame_kg": 5.1584,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.20444390390616,
+        "peak_arm_mm": 388.3733629312092,
+        "drive_J": [
+          56.511685027901144,
+          102.28945508370343,
+          170.95611016740688
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.7584343497472545
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 0
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "solid",
+        150
+      ],
+      "kg": 57.4638,
+      "frame_kg": 5.1584,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        420,
+        240,
+        300,
+        "fan",
+        190,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.77835524508893,
+      "frame_kg": 3.5325712450889286,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "path",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.738751089674457,
+        "peak_arm_mm": 405.2998768135571,
+        "drive_J": [
+          60.32816492624613,
+          113.73889477873836,
+          193.85498955747673
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.712099234892023
+      },
+      "invalid": {
+        "wheel1_-12": "arm",
+        "wheel2_-12": "arm",
+        "wheel3_-12": "arm",
+        "wheel4_-12": "arm",
+        "wheel5_-12": "arm",
+        "wheel6_-12": "arm"
+      },
+      "rejected": 0,
+      "solved": 54,
+      "generation": 1
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1423392237964,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.06808016997429,
+          100.95864050992287,
+          168.29448101984573
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.646728943679458
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.90836355203445,
+      "frame_kg": 3.662579552034448,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.6020897760172242,
+        "mm": 4.344619352208634,
+        "stress_MPa": 176.26260902804427,
+        "euler": 4.560367199891282
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "paired",
+        150
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "paired",
+        150
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.67467524508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.59021338654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        265,
+        "fan",
+        150,
+        100,
+        200,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.85042837309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.7947837312511625,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          53.5855409375083,
+          93.51102281252491,
+          153.39924562504982
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.2083601816836556
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "splayed",
+        170,
+        100,
+        160,
+        220,
+        "paired",
+        200
+      ],
+      "kg": 55.90836355203445,
+      "frame_kg": 3.662579552034448,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.6020897760172242,
+        "mm": 4.344619352208634,
+        "stress_MPa": 176.26260902804427,
+        "euler": 4.560367199891282
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.7017949308909106,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350651,
+          112.94697709051952,
+          192.271154181039
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407877
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        180,
+        200,
+        "solid",
+        150
+      ],
+      "kg": 57.252984,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.385466627835476,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          57.80470448453912,
+          106.16851345361735,
+          178.71422690723472
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.575098520904472
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "parallel",
+        170,
+        120,
+        180,
+        200,
+        "paired",
+        150
+      ],
+      "kg": 55.96797955203445,
+      "frame_kg": 3.662579552034448,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.6020897760172242,
+        "mm": 4.344619352208634,
+        "stress_MPa": 176.26260902804427,
+        "euler": 4.560367199891282
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.322083847437791,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          57.35197033884136,
+          104.8103110165241,
+          175.9978220330482
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.6017432016322175
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        660,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 56.074899552034445,
+      "frame_kg": 3.7694995520344485,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.6020897760172242,
+        "mm": 4.344619352208634,
+        "stress_MPa": 176.26260902804427,
+        "euler": 4.560367199891282
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 1
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        220,
+        "solid",
+        150
+      ],
+      "kg": 57.4638,
+      "frame_kg": 5.1584,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        200,
+        200,
+        "paired",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8068343000849323,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          53.671616429178094,
+          93.76924928753428,
+          153.91569857506855
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.548738863608946
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        150
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        190,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.76015209017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.666081405946515,
+        "peak_arm_mm": 375.9002828221495,
+        "drive_J": [
+          59.80909575676082,
+          112.18168727028247,
+          190.74057454056495
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.447566539681429
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "solid",
+        150
+      ],
+      "kg": 57.252984,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.75914897601722,
+      "frame_kg": 3.513364976017224,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5274824880086123,
+        "mm": 1.875813963726432,
+        "stress_MPa": 65.5102182146723,
+        "euler": 2.6676856998067477
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.891252373096044,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1423392237964,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.06808016997429,
+          100.95864050992287,
+          168.29448101984573
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.646728943679458
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.69065338654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        200
+      ],
+      "kg": 55.67467524508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        660,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "solid",
+        150
+      ],
+      "kg": 57.555384000000004,
+      "frame_kg": 5.3096,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.4256,
+        "mm": 0.5459074382296871,
+        "stress_MPa": 20.75350591616992,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        160,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.59021338654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.801242639994368,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.77453314281692,
+          115.07799942845075,
+          196.53319885690146
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 7.368198709386133
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "splayed",
+        170,
+        120,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.64982938654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.6524824688016784,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          59.711960491440564,
+          111.89028147432168,
+          190.15776294864335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.7788434340709
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 2
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        280,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        200
+      ],
+      "kg": 55.79390724508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1563891187702717,
+        "peak_arm_mm": 377.88163607985564,
+        "drive_J": [
+          56.1684365626448,
+          101.25970968793439,
+          168.8966193758688
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.824598830216381
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        300,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587650044930921,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          59.248871749506584,
+          110.50101524851975,
+          187.37923049703946
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.806540764087146
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        200,
+        "zigzag",
+        200
+      ],
+      "kg": 55.61505924508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.6382156556274916,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.61005468305351,
+          111.58456404916055,
+          189.54632809832106
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.527973026209443
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        200,
+        220,
+        "cross",
+        150
+      ],
+      "kg": 55.85042837309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.7947837312511625,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          53.5855409375083,
+          93.51102281252491,
+          153.39924562504982
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.2083601816836556
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.69065338654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        660,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.75914897601722,
+      "frame_kg": 3.513364976017224,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5274824880086123,
+        "mm": 1.875813963726432,
+        "stress_MPa": 65.5102182146723,
+        "euler": 2.6676856998067477
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.64982938654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.0072507436829348,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          55.10316245487811,
+          98.06388736463433,
+          162.50497472926867
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.99137360666516
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.59021338654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.701794930890909,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          60.06419236350649,
+          112.94697709051948,
+          192.27115418103892
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.744624010407874
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        220,
+        "paired",
+        150
+      ],
+      "kg": 55.85042837309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.916134491551446,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.45233208251034,
+          96.111396247531,
+          158.599992495062
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.549307461872521
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 55.983064090177855,
+      "frame_kg": 3.6776640901778577,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "splayed",
+        190,
+        100,
+        160,
+        200,
+        "paired",
+        50
+      ],
+      "kg": 55.76015209017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.6660814059465143,
+        "peak_arm_mm": 375.9002828221495,
+        "drive_J": [
+          59.80909575676082,
+          112.18168727028245,
+          190.74057454056492
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.447566539681426
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        280,
+        "fan",
+        170,
+        100,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8666316439285815,
+        "peak_arm_mm": 377.88163607985564,
+        "drive_J": [
+          54.098740313775586,
+          95.05062094132676,
+          156.4784418826535
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.294241877556075
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        280,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "solid",
+        50
+      ],
+      "kg": 57.507864,
+      "frame_kg": 5.262080000000001,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.5798329016044157,
+        "peak_arm_mm": 368.27427556846425,
+        "drive_J": [
+          59.19303501146012,
+          110.33350503438034,
+          187.04421006876066
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.429977881677438
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 3
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        280,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.515033625548269,
+        "peak_arm_mm": 368.27427556846425,
+        "drive_J": [
+          58.7301830396305,
+          108.94494911889149,
+          184.26709823778296
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.479983172980797
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1423392237964,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.06808016997429,
+          100.95864050992287,
+          168.29448101984573
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.646728943679458
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.214318347066158,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          56.58221676475827,
+          102.50105029427482,
+          171.37930058854963
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.108346802436602
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.983064090177855,
+      "frame_kg": 3.6776640901778577,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1423392237964,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.06808016997429,
+          100.95864050992287,
+          168.29448101984573
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.646728943679458
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "splayed",
+        170,
+        100,
+        160,
+        200,
+        "zigzag",
+        200
+      ],
+      "kg": 55.61505924508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.6382156556274925,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.61005468305351,
+          111.58456404916056,
+          189.5463280983211
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.5279730262094455
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        300,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.587650044930921,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          59.248871749506584,
+          110.50101524851975,
+          187.37923049703946
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.806540764087146
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        190,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.60491745240399,
+        "peak_arm_mm": 375.9002828221495,
+        "drive_J": [
+          59.37221037431422,
+          110.87103112294265,
+          188.11926224588532
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.093891568979002
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.831636373096046,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.67158037309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587479725828678,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.24765518449056,
+          110.49736555347167,
+          187.37193110694335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.602264158426996
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "parallel",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        265,
+        "fan",
+        170,
+        120,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.8068343000849323,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          53.671616429178094,
+          93.76924928753428,
+          153.91569857506855
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.548738863608946
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 4
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        200,
+        "solid",
+        150
+      ],
+      "kg": 57.312599999999996,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "work": {
+        "rad": 3.0072507436829348,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          55.10316245487811,
+          98.06388736463433,
+          162.50497472926867
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.99137360666516
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        225,
+        265,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.87938409017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        265,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "splayed",
+        150,
+        120,
+        180,
+        220,
+        "zigzag",
+        200
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.147340911361714,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          56.103806509726525,
+          101.06581952917958,
+          168.50883905835917
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.139984038608697
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        150
+      ],
+      "kg": 55.831636373096046,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.76015209017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587479725828678,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.24765518449056,
+          110.49736555347167,
+          187.37193110694335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.602264158426996
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.734291245088926,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.214318347066158,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          56.58221676475827,
+          102.50105029427482,
+          171.37930058854963
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.108346802436602
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.769061386548024,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.909632,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.861736828976686,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.06377734983348,
+          94.94573204950042,
+          156.26866409900083
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.5955886086303686
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.75026938654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.214318347066158,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          56.58221676475827,
+          102.50105029427482,
+          171.37930058854963
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.108346802436602
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        660,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.90836355203445,
+      "frame_kg": 3.662579552034449,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.6020897760172247,
+        "mm": 1.571056786605906,
+        "stress_MPa": 50.48532324094613,
+        "euler": 4.542974147910602
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "zigzag",
+        50
+      ],
+      "kg": 55.61505924508893,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587479725828678,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.24765518449056,
+          110.49736555347167,
+          187.37193110694335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.602264158426996
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        660,
+        400,
+        260,
+        265,
+        "parallel",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.90836355203445,
+      "frame_kg": 3.662579552034449,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.6020897760172247,
+        "mm": 1.571056786605906,
+        "stress_MPa": 50.48532324094613,
+        "euler": 4.542974147910602
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 5
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "parallel",
+        170,
+        120,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.9441252523928645,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.65226608852046,
+          96.71119826556139,
+          159.79959653112277
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.0295871144772395
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "parallel",
+        170,
+        100,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.80988538654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 2.916134491551446,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.45233208251034,
+          96.111396247531,
+          158.599992495062
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.549307461872521
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        190,
+        100,
+        200,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.734291245088926,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "path",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.0587009516188703,
+        "peak_arm_mm": 405.2998768135571,
+        "drive_J": [
+          55.47066394013479,
+          99.16639182040439,
+          164.70998364080876
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.95010261743167
+      },
+      "invalid": {
+        "wheel1_-12": "arm",
+        "wheel2_-12": "arm",
+        "wheel3_-12": "arm",
+        "wheel4_-12": "arm",
+        "wheel5_-12": "arm",
+        "wheel6_-12": "arm"
+      },
+      "rejected": 0,
+      "solved": 54,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "parallel",
+        170,
+        100,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5995488651969634,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.333863322835455,
+          110.75598996850637,
+          187.8891799370127
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663046
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "splayed",
+        150,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.831636373096046,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.56698463333871,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.10126166670507,
+          110.05818500011522,
+          186.49357000023045
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.2213021099085655
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "splayed",
+        170,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.2143183470661585,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          56.58221676475827,
+          102.50105029427482,
+          171.37930058854965
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.108346802436602
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        265,
+        "fan",
+        170,
+        120,
+        180,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.64982938654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.157668870698985,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          56.177577647849894,
+          101.2871329435497,
+          168.95146588709937
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.001505550163868
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "cross",
+        200
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        660,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.90836355203445,
+      "frame_kg": 3.662579552034449,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.6020897760172247,
+        "mm": 1.571056786605906,
+        "stress_MPa": 50.48532324094613,
+        "euler": 4.542974147910602
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.157668870698985,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.177577647849894,
+          101.2871329435497,
+          168.95146588709937
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.001505550163868
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        660,
+        400,
+        240,
+        300,
+        "splayed",
+        170,
+        100,
+        160,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.699532976017224,
+      "frame_kg": 3.513364976017224,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5274824880086123,
+        "mm": 1.875813963726432,
+        "stress_MPa": 65.5102182146723,
+        "euler": 2.6676856998067477
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.868433814456386,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          61.254470103259905,
+          116.5178103097797,
+          199.4128206195594
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 7.36063595052129
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.86383209017786,
+      "frame_kg": 3.6776640901778577,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.6382156556274916,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.61005468305351,
+          111.58456404916055,
+          189.54632809832106
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.527973026209443
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        300,
+        "fan",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        150
+      ],
+      "kg": 55.891252373096044,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587650044930921,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          59.248871749506584,
+          110.50101524851975,
+          187.37923049703946
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.806540764087146
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.81976809017786,
+      "frame_kg": 3.5739840901778575,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 3.972703723512759,
+        "stress_MPa": 171.0089081271873,
+        "euler": 5.002163586199212
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.5669846333387047,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.101261666705035,
+          110.05818500011512,
+          186.4935700002302
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.221302109908553
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "paired",
+        50
+      ],
+      "kg": 55.831636373096046,
+      "frame_kg": 3.585852373096045,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 6
+    },
+    {
+      "gene": [
+        640,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        180,
+        220,
+        "solid",
+        50
+      ],
+      "kg": 57.4638,
+      "frame_kg": 5.1584,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 1.3824,
+        "mm": 0.4977681758608228,
+        "stress_MPa": 20.124611797498105,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1423392237964,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          56.06808016997429,
+          100.95864050992287,
+          168.29448101984573
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.646728943679458
+      },
+      "invalid": {},
+      "rejected": 4,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        160,
+        200,
+        "zigzag",
+        200
+      ],
+      "kg": 55.63103738654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.8684338144563863,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          61.25447010325991,
+          116.5178103097797,
+          199.41282061955943
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 7.36063595052129
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        400,
+        225,
+        300,
+        "splayed",
+        150,
+        120,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.709445386548026,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.1473409113617135,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          56.103806509726525,
+          101.06581952917958,
+          168.50883905835914
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.139984038608697
+      },
+      "invalid": {},
+      "rejected": 8,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        420,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "zigzag",
+        50
+      ],
+      "kg": 55.63103738654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.587479725828678,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          59.24765518449056,
+          110.49736555347167,
+          187.37193110694335
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.602264158426996
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.80988538654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 2.916134491551446,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          54.45233208251034,
+          96.111396247531,
+          158.599992495062
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 5.549307461872521
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        120,
+        180,
+        200,
+        "zigzag",
+        150
+      ],
+      "kg": 55.64982938654802,
+      "frame_kg": 3.3444293865480224,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.322083847437791,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          57.35197033884136,
+          104.8103110165241,
+          175.9978220330482
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.6017432016322175
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        265,
+        "fan",
+        170,
+        100,
+        160,
+        220,
+        "zigzag",
+        50
+      ],
+      "kg": 55.77835524508893,
+      "frame_kg": 3.5325712450889286,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.5995488651969616,
+        "peak_arm_mm": 365.0061537878937,
+        "drive_J": [
+          59.33386332283544,
+          110.75598996850633,
+          187.8891799370126
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.130080926663041
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        640,
+        400,
+        240,
+        300,
+        "fan",
+        190,
+        100,
+        180,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.734291245088926,
+      "frame_kg": 3.4288912450889284,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5176456225444643,
+        "mm": 1.7137760986185724,
+        "stress_MPa": 63.574576945287745,
+        "euler": 2.8996358711071752
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "path",
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.3030111525540535,
+        "peak_arm_mm": 405.2998768135571,
+        "drive_J": [
+          57.21573680395752,
+          104.40161041187257,
+          175.18042082374515
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.021283950357403
+      },
+      "invalid": {
+        "wheel1_-12": "arm",
+        "wheel2_-12": "arm",
+        "wheel3_-12": "arm",
+        "wheel4_-12": "arm",
+        "wheel5_-12": "arm",
+        "wheel6_-12": "arm"
+      },
+      "rejected": 0,
+      "solved": 54,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "parallel",
+        150,
+        120,
+        160,
+        220,
+        "cross",
+        50
+      ],
+      "kg": 55.790812373096045,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.7904,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "force_or_coverage"
+      ],
+      "work": {
+        "rad": 3.5019193586654653,
+        "peak_arm_mm": 355.0063491423626,
+        "drive_J": [
+          58.63650970475332,
+          108.66392911425997,
+          183.70505822851996
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.289378861127526
+      },
+      "invalid": {},
+      "rejected": 12,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        640,
+        420,
+        260,
+        300,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.86383209017786,
+      "frame_kg": 3.6776640901778577,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5901920450889289,
+        "mm": 1.4343081894389471,
+        "stress_MPa": 48.989840273614625,
+        "euler": 4.982423768001336
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "work": {
+        "rad": 3.801242639994368,
+        "peak_arm_mm": 386.18492168203977,
+        "drive_J": [
+          60.77453314281692,
+          115.07799942845075,
+          196.53319885690146
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 7.368198709386133
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    },
+    {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        180,
+        200,
+        "paired",
+        150
+      ],
+      "kg": 55.73119637309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.730784,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 3.6225450345256016,
+        "stress_MPa": 165.7535083624435,
+        "euler": 5.502903390835357
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "rail"
+      ],
+      "work": {
+        "rad": 3.3854666278354757,
+        "peak_arm_mm": 395.30831681794336,
+        "drive_J": [
+          57.80470448453912,
+          106.16851345361735,
+          178.7142269072347
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 6.575098520904472
+      },
+      "invalid": {},
+      "rejected": 0,
+      "solved": 60,
+      "generation": 7
+    }
+  ],
+  "eligible": 35,
+  "selected": [
+    [
+      620,
+      420,
+      240,
+      300,
+      "fan",
+      170,
+      100,
+      200,
+      220,
+      "zigzag",
+      150
+    ],
+    [
+      620,
+      400,
+      260,
+      265,
+      "fan",
+      150,
+      100,
+      160,
+      200,
+      "cross",
+      50
+    ]
+  ]
+}

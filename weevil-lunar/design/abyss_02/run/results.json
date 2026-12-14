@@ -1,0 +1,516 @@
+{
+  "designs": {
+    "reference": {
+      "gene": [
+        620,
+        400,
+        240,
+        300,
+        "splayed",
+        190,
+        120,
+        180,
+        220,
+        "solid",
+        200
+      ],
+      "kg": 57.372215999999995,
+      "frame_kg": 5.0072,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 1.3392,
+        "mm": 0.45254552389739294,
+        "stress_MPa": 19.495717678826292,
+        "euler": null
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [
+        "reserve"
+      ],
+      "challenge_work": {
+        "rad": 17.179070661541136,
+        "peak_arm_mm": 416.46380968162134,
+        "drive_J": [
+          156.3304475824367,
+          401.7457427473101,
+          769.8686854946203
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 19.072120047188477
+      },
+      "invalid": {
+        "wheel1_-25": "arm",
+        "wheel2_-25": "arm",
+        "wheel3_-25": "arm",
+        "wheel4_-25": "arm",
+        "wheel5_-25": "arm",
+        "wheel6_-25": "arm",
+        "cross1_-1": "arm",
+        "cross1_1": "arm",
+        "cross2_-1": "arm",
+        "cross2_1": "arm",
+        "cross3_-1": "arm",
+        "cross3_1": "arm",
+        "alternating": "arm",
+        "inverse": "arm"
+      },
+      "results": {
+        "level": {
+          "pass": 2844
+        }
+      }
+    },
+    "work": {
+      "gene": [
+        620,
+        420,
+        240,
+        300,
+        "fan",
+        170,
+        100,
+        200,
+        220,
+        "zigzag",
+        150
+      ],
+      "kg": 55.80988538654802,
+      "frame_kg": 3.444869386548022,
+      "tube_kg": 1.850016,
+      "rail": {
+        "kg": 0.5078146932740114,
+        "mm": 1.5614414157105065,
+        "stress_MPa": 61.642519065368425,
+        "euler": 3.1585782799695
+      },
+      "structure": {
+        "tube_bending_stress_pa": 56430665.677379675,
+        "tube_yield_factor": 4.253006713975455,
+        "tube_tip_deflection_m": 0.0010555533212696332,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "challenge_work": {
+        "rad": 15.334460504499958,
+        "peak_arm_mm": 406.77649870186616,
+        "drive_J": [
+          143.15466074642828,
+          362.21838223928484,
+          690.8139644785697
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 17.420533734053173
+      },
+      "invalid": {
+        "wheel1_-25": "arm",
+        "wheel2_-25": "arm",
+        "wheel3_-25": "arm",
+        "wheel4_-25": "arm",
+        "wheel5_-25": "arm",
+        "wheel6_-25": "arm",
+        "cross1_-1": "arm",
+        "cross1_1": "arm",
+        "cross2_-1": "arm",
+        "cross2_1": "arm",
+        "cross3_-1": "arm",
+        "cross3_1": "arm",
+        "alternating": "arm",
+        "inverse": "arm"
+      },
+      "results": {
+        "level": {
+          "pass": 2844
+        },
+        "wheel1_-25": {
+          "arm": 36
+        },
+        "wheel1_25": {
+          "pass": 36
+        },
+        "wheel2_-25": {
+          "arm": 36
+        },
+        "wheel2_25": {
+          "pass": 36
+        },
+        "wheel3_-25": {
+          "arm": 36
+        },
+        "wheel3_25": {
+          "pass": 36
+        },
+        "wheel4_-25": {
+          "arm": 36
+        },
+        "wheel4_25": {
+          "pass": 36
+        },
+        "wheel5_-25": {
+          "arm": 36
+        },
+        "wheel5_25": {
+          "pass": 36
+        },
+        "wheel6_-25": {
+          "arm": 36
+        },
+        "wheel6_25": {
+          "pass": 36
+        },
+        "cross1_-1": {
+          "arm": 36
+        },
+        "cross1_1": {
+          "arm": 36
+        },
+        "cross2_-1": {
+          "arm": 36
+        },
+        "cross2_1": {
+          "arm": 36
+        },
+        "cross3_-1": {
+          "arm": 36
+        },
+        "cross3_1": {
+          "arm": 36
+        },
+        "alternating": {
+          "arm": 2844
+        },
+        "inverse": {
+          "arm": 36
+        }
+      }
+    },
+    "stiffness": {
+      "gene": [
+        620,
+        400,
+        260,
+        265,
+        "fan",
+        150,
+        100,
+        160,
+        200,
+        "cross",
+        50
+      ],
+      "kg": 55.67158037309605,
+      "frame_kg": 3.4854123730960453,
+      "tube_kg": 1.671168,
+      "rail": {
+        "kg": 0.5783061865480228,
+        "mm": 1.3057916348827583,
+        "stress_MPa": 47.496299872271976,
+        "euler": 5.4804291536425795
+      },
+      "structure": {
+        "tube_bending_stress_pa": 51300605.16125426,
+        "tube_yield_factor": 4.6783073853729995,
+        "tube_tip_deflection_m": 0.0007930528334106939,
+        "shaft_von_mises_pa": 437208185.62078047,
+        "shaft_yield_factor": 2.0585158960876124,
+        "shaft_bending_moment_nm": 167.5655285499874,
+        "bearing_reaction_n": 3002.2157198539408,
+        "bearing_static_capacity_ratio": 2.1817219717704566
+      },
+      "gates": [],
+      "challenge_work": {
+        "rad": 18.879747617072926,
+        "peak_arm_mm": 366.49655434629017,
+        "drive_J": [
+          168.47814012194948,
+          438.1888203658484,
+          842.7548407316968
+        ],
+        "aux_J": 2200.0,
+        "minimum_serial_s": 20.747376289501226
+      },
+      "invalid": {},
+      "results": {
+        "level": {
+          "pass": 2844
+        },
+        "wheel1_-25": {
+          "pass": 36
+        },
+        "wheel1_25": {
+          "pass": 36
+        },
+        "wheel2_-25": {
+          "pass": 36
+        },
+        "wheel2_25": {
+          "pass": 36
+        },
+        "wheel3_-25": {
+          "pass": 36
+        },
+        "wheel3_25": {
+          "pass": 36
+        },
+        "wheel4_-25": {
+          "pass": 36
+        },
+        "wheel4_25": {
+          "pass": 36
+        },
+        "wheel5_-25": {
+          "pass": 36
+        },
+        "wheel5_25": {
+          "pass": 36
+        },
+        "wheel6_-25": {
+          "pass": 36
+        },
+        "wheel6_25": {
+          "pass": 36
+        },
+        "cross1_-1": {
+          "pass": 36
+        },
+        "cross1_1": {
+          "pass": 36
+        },
+        "cross2_-1": {
+          "pass": 36
+        },
+        "cross2_1": {
+          "pass": 36
+        },
+        "cross3_-1": {
+          "pass": 36
+        },
+        "cross3_1": {
+          "pass": 36
+        },
+        "alternating": {
+          "pass": 2844
+        },
+        "inverse": {
+          "pass": 36
+        }
+      }
+    }
+  },
+  "hardware_release": false,
+  "rail_controls_620mm": {
+    "solid": {
+      "kg": 1.3392,
+      "mm": 0.45254552389739294,
+      "stress_MPa": 19.495717678826292,
+      "euler": null
+    },
+    "zigzag": {
+      "kg": 0.5078146932740114,
+      "mm": 1.5614414157105065,
+      "stress_MPa": 61.642519065368425,
+      "euler": 3.1585782799695
+    },
+    "cross": {
+      "kg": 0.5783061865480228,
+      "mm": 1.3057916348827583,
+      "stress_MPa": 47.496299872271976,
+      "euler": 5.4804291536425795
+    },
+    "paired": {
+      "kg": 0.5783061865480228,
+      "mm": 3.6225450345256016,
+      "stress_MPa": 165.7535083624435,
+      "euler": 5.502903390835357
+    }
+  },
+  "profiles_mm": {
+    "level": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wheel1_-25": [
+      -25,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wheel1_25": [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wheel2_-25": [
+      0,
+      -25,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wheel2_25": [
+      0,
+      25,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wheel3_-25": [
+      0,
+      0,
+      -25,
+      0,
+      0,
+      0
+    ],
+    "wheel3_25": [
+      0,
+      0,
+      25,
+      0,
+      0,
+      0
+    ],
+    "wheel4_-25": [
+      0,
+      0,
+      0,
+      -25,
+      0,
+      0
+    ],
+    "wheel4_25": [
+      0,
+      0,
+      0,
+      25,
+      0,
+      0
+    ],
+    "wheel5_-25": [
+      0,
+      0,
+      0,
+      0,
+      -25,
+      0
+    ],
+    "wheel5_25": [
+      0,
+      0,
+      0,
+      0,
+      25,
+      0
+    ],
+    "wheel6_-25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      -25
+    ],
+    "wheel6_25": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      25
+    ],
+    "cross1_-1": [
+      -18,
+      0,
+      0,
+      18,
+      0,
+      0
+    ],
+    "cross1_1": [
+      18,
+      0,
+      0,
+      -18,
+      0,
+      0
+    ],
+    "cross2_-1": [
+      0,
+      -18,
+      0,
+      0,
+      18,
+      0
+    ],
+    "cross2_1": [
+      0,
+      18,
+      0,
+      0,
+      -18,
+      0
+    ],
+    "cross3_-1": [
+      0,
+      0,
+      -18,
+      0,
+      0,
+      18
+    ],
+    "cross3_1": [
+      0,
+      0,
+      18,
+      0,
+      0,
+      -18
+    ],
+    "alternating": [
+      20,
+      -20,
+      20,
+      -20,
+      20,
+      -20
+    ],
+    "inverse": [
+      -20,
+      20,
+      -20,
+      20,
+      -20,
+      20
+    ]
+  },
+  "hashes": {
+    "evolve_abyss.py": "1e66972d73899535fbcf2fc2e19e69d8eedb405c21cc64f7bed6c98160e60e45",
+    "spec.json": "24320dd5f229902935c76061de307cc724d3d0a4f0019a2385ed933316e4269b",
+    "location.csv.gz": "210445dca2708081983b7e735ce571dca474188eb388fff2d90a7612d9600659",
+    "search.json": "5224a58ddd96a67535217fca07de3be48b0fd187247d9d1177904e45d825d672",
+    "ledger.csv": "e7f0b7fbd8157c1ae782c0aa81970bed0f287cbc492dfc50ffdf8381a64415a6"
+  }
+}

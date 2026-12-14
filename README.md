@@ -10,6 +10,10 @@ is a separate research track; its traction gains do not qualify this rover.
 
 The [COTS-1.2-G landing guide candidate](weevil-lunar/design/cots_v1_2/README.md) models the 25 mm stroke and budgets 56.775 kg. It is a packaging study only. The [preloaded roller alternative](weevil-lunar/design/support_pair_01/README.md) still fails 1,080 leg-loss cases and the reserve requirement; it is rejected.
 
+## Abyss 02 · evolutionary design comparison
+
+[Compare the 118 layouts, terrain challenges and STEP model](weevil-lunar/design/abyss_02/README.md). The compact cross-braced geometry is a bench-study candidate. Forty interface overlaps remain. No new release.
+
 ## Passive parking and deep-sea inspiration
 
 [Compare mechanical locks, rocker-bogie parking and evolving compliant feet](weevil-lunar/design/abyss_01/README.md). The placement of backup mass changes which joint fails. The proposed comparison is a restrained single-limb experiment; no hardware release.
