@@ -1,0 +1,24 @@
+{
+  "radial_running_mm": 0.1,
+  "compressed_lower_mm": 5,
+  "compressed_upper_mm": 5,
+  "minimum_bush_engagement_mm": 12,
+  "design": "WEEVIL-COTS-1.2-G",
+  "solids": 98,
+  "poses": 31,
+  "remaining_pairs": 60,
+  "new_swept_pairs": 0,
+  "step_relative_volume_error": 9.57012247226885e-14,
+  "modeled_kg_each": 0.199612,
+  "remaining_kg_each": 0.060388,
+  "candidate_kg": 56.775,
+  "reserve_kg": 3.225,
+  "hardware_motion_allowed": false,
+  "fabrication_released": false,
+  "impact_validated": false,
+  "sha256": {
+    "spec.json": "b684189c31b6760d0117a7e383870d17e03703e85fb93c0ec8063f7acaf10518",
+    "build_landing_guides.py": "fe30fba3962fc0844f87638989792143b04ca3f16d107b42d94a24d648522265",
+    "guide_candidate.step": "ab04455f21bdd50705210665fb9f4f4f9e72c855ea45010872376af90e9333f2"
+  }
+}

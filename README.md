@@ -6,6 +6,10 @@ commercial-component ground prototype is **COTS-1.1** on
 instrumented passive foot pads. The older helical/screw-foot soil experiment
 is a separate research track; its traction gains do not qualify this rover.
 
+## Design review · 14 December 2026
+
+The [COTS-1.2-G landing guide candidate](weevil-lunar/design/cots_v1_2/README.md) models the 25 mm stroke and budgets 56.775 kg. It is a packaging study only. The [preloaded roller alternative](weevil-lunar/design/support_pair_01/README.md) still fails 1,080 leg-loss cases and the reserve requirement; it is rejected.
+
 ## Start with the current design
 
 - [COTS-1.1 design and unresolved interfaces](weevil-lunar/design/cots_v1_1/README.md)

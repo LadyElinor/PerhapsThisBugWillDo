@@ -1,0 +1,37 @@
+{
+  "original": {
+    "cases": 6480,
+    "nominal_rejected": 0,
+    "leg_loss_rejected": 2925,
+    "roller_loss_rejected": 0,
+    "rescued": 0,
+    "regressed": 0
+  },
+  "fixed": {
+    "cases": 8640,
+    "nominal_rejected": 0,
+    "leg_loss_rejected": 1080,
+    "roller_loss_rejected": 0,
+    "rescued": 1845,
+    "regressed": 0
+  },
+  "variable": {
+    "cases": 8640,
+    "nominal_rejected": 0,
+    "leg_loss_rejected": 378,
+    "roller_loss_rejected": 0,
+    "rescued": 2547,
+    "regressed": 0
+  },
+  "allocated_kg": 57.335,
+  "reserve_kg": 2.665,
+  "reserve_met": false,
+  "adopted": false,
+  "hardware_motion_allowed": false,
+  "fabrication_released": false,
+  "hashes": {
+    "spec.json": "f0f713bae0119f074124a6ae4c764b6d4b6ae95bd9dd5cdf9fc7ecd2eb72a476",
+    "screen_support_pair.py": "c538e5b450dbe9bcfce5b472128c9cbf92622d04b831dbf5b785abb721017024",
+    "cases.csv": "9ebd9458d305585030c015cf8683c65d03b797e1093d37e44e951b41d40dbd16"
+  }
+}

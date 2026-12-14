@@ -166,6 +166,12 @@ jobs:
         run: python verification/cots/export_site_evidence.py --output /tmp/cots-site-evidence.json
       - name: Rebuild corrected CAD exchange
         run: python cad/scripts/build_cots_revision.py --output /tmp/cots-cad-revision
+      - name: Check landing-guide sweep and STEP exchange
+        run: python cad/scripts/build_landing_guides.py --output /tmp/cots-guide-study
+      - name: Replay preloaded support study
+        run: |
+          python verification/cots/screen_support_pair.py --output /tmp/cots-pair-study
+          cmp design/support_pair_01/run/cases.csv /tmp/cots-pair-study/cases.csv
       - name: Upload generated COTS artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -178,4 +184,6 @@ jobs:
             /tmp/cots-site-evidence.json
             /tmp/cots-cad/
             /tmp/cots-cad-revision/
+            /tmp/cots-guide-study/
+            /tmp/cots-pair-study/
           retention-days: 30
