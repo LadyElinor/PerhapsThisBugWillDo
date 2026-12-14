@@ -36,6 +36,20 @@ FIELDS = (
 TEMPLATE = Path(__file__).with_name("tranche_02") / "bench_manifest_template.json"
 
 
+def unique_object(pairs):
+    """Reject ambiguous JSON rather than silently keeping the last declaration."""
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"Duplicate manifest key: {key}")
+        result[key] = value
+    return result
+
+
+def nonblank_text(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
 def finish(status, reasons, checks=None, metrics=None):
     return {
         "status": status,
@@ -47,6 +61,8 @@ def finish(status, reasons, checks=None, metrics=None):
         "scope": "M5 and E2 numerical record checks only; physical review remains required",
         "excluded": [
             "calibration authenticity",
+            "independent proof that the hold interval was declared before acquisition",
+            "completeness of the original acquisition outside the supplied CSV",
             "internal winding temperature unless separately instrumented",
             "voltage transients and regeneration E1",
             "fault-response timing C2",
@@ -60,7 +76,7 @@ def evaluate_record(manifest_path: Path) -> dict[str, Any]:
     if not manifest_path.exists():
         return finish("SOURCE-GATED", ["No acquisition manifest supplied"])
     try:
-        m = json.loads(manifest_path.read_text())
+        m = json.loads(manifest_path.read_text(), object_pairs_hook=unique_object)
         if not isinstance(m, dict):
             return finish("REJECTED", ["Manifest must be an object"])
         if m.get("dataset_origin") not in ("measured", "synthetic_control") or not m.get("csv_file"):
@@ -102,8 +118,10 @@ def evaluate_record(manifest_path: Path) -> dict[str, Any]:
             "calibration_record",
             "protocol_id",
         ):
-            if not m.get(key):
+            if m.get(key) is None or (isinstance(m.get(key), str) and not m[key].strip()):
                 return finish("SOURCE-GATED", [f"Missing provenance field: {key}"])
+            if not nonblank_text(m[key]):
+                return finish("REJECTED", [f"Provenance field must be nonblank text: {key}"])
         if m["protocol_id"] != "COTS-T02-HOLD-01":
             return finish("REJECTED", ["Unknown hold protocol"])
         acquired = datetime.fromisoformat(m["acquisition_utc"].replace("Z", "+00:00"))
@@ -116,13 +134,13 @@ def evaluate_record(manifest_path: Path) -> dict[str, Any]:
         if not isinstance(limits, dict) or not isinstance(m.get("temperature_limit_sources", {}), dict):
             return finish("REJECTED", ["Temperature limits and sources must be objects"])
         for channel in ("motor_case_temp_c", "driver_temp_c"):
-            if channel not in limits or not m.get("temperature_limit_sources", {}).get(channel):
+            if channel not in limits or not nonblank_text(m.get("temperature_limit_sources", {}).get(channel)):
                 return finish(
                     "SOURCE-GATED", [f"Missing supplier limit for the actual measurement location: {channel}"]
                 )
-            if not isinstance(limits[channel], (int, float)) or not math.isfinite(limits[channel]):
+            if isinstance(limits[channel], bool) or not isinstance(limits[channel], (int, float)) or not math.isfinite(limits[channel]):
                 return finish("REJECTED", [f"Invalid temperature limit: {channel}"])
-        if not isinstance(m.get("target_torque_nm"), (float, int)) or not math.isfinite(m["target_torque_nm"]):
+        if isinstance(m.get("target_torque_nm"), bool) or not isinstance(m.get("target_torque_nm"), (float, int)) or not math.isfinite(m["target_torque_nm"]):
             return finish("SOURCE-GATED", ["A finite hold target is required"])
     except (ValueError, TypeError, KeyError, OSError, AttributeError) as exc:
         return finish("REJECTED", [f"Malformed record or manifest: {exc}"])

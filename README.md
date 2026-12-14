@@ -1,10 +1,31 @@
 # PerhapsThisBugWillDo 🪲🌙
 
-**Weevil-Lunar** is a biomimetic robotics sandbox that treats locomotion as **constrained dynamical systems cartography**:
+**Lunar Weevil is an unvalidated robotics research project.** The current
+commercial-component ground prototype is **COTS-1.1** on
+`codex/cots-rover-design`. It uses six articulated three-joint legs and
+instrumented passive foot pads. The older helical/screw-foot soil experiment
+is a separate research track; its traction gains do not qualify this rover.
 
-joint manifolds → reachable sets → contact constraints → mission feasibility.
+## Start with the current design
 
-This repo is the working lab notebook + executable scaffold for comparing arthropod-inspired morphologies under lunar regolith contact mechanics.
+- [COTS-1.1 design and unresolved interfaces](weevil-lunar/design/cots_v1_1/README.md)
+- [Correction report and negative results](weevil-lunar/verification/cots/tranche_03/README.md)
+- [Commercial components, mass and power budgets](weevil-lunar/design/cots_v1/README.md)
+- [Mechanical/electrical interfaces](weevil-lunar/design/cots_v1/interfaces.md)
+- [Acceptance requirements](weevil-lunar/design/cots_v1/acceptance.md)
+- [December review and evidence export](weevil-lunar/docs/review_2026_12_14.md)
+
+**Fabrication and hardware motion remain blocked.** The committed tranche 03
+report retains 60 unresolved leg-interface overlap pairs after the chassis
+corrections resolve ten pairs. All six phases fail the sampled static support-loss contingency
+check (2,925 of 5,400 loss cases rejected). Its 1,080 nominal cases pass only
+the declared sampled constraints. None of these counts is a measured failure
+rate, recovery probability, or hardware-release decision.
+
+Mass allocation is 56.335 kg within a 60 kg gross limit; the 3.665 kg reserve
+covers unresolved construction details, not committed payload. No physical
+hold, thermal, braking or recovery evidence is supplied. A green CI run means
+software/correction checks passed, not that construction or motion is approved.
 
 ## What’s here
 
@@ -90,7 +111,8 @@ This project compares morphologies via:
 → reachable trajectories
 → mission role fit.
 
-On the Moon, traction must come from **geometry + control**, not weight.
+Contact forces still depend on normal load, gravity, terrain and geometry.
+The old contact model remains subject to [its model-use restrictions](weevil-lunar/DECISION_MEMO.md).
 
 ## v0.3 contact knobs (slope rescue)
 

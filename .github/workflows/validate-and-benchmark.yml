@@ -162,6 +162,8 @@ jobs:
         run: python verification/cots/check_all_geometry.py --output /tmp/cots-geometry.json
       - name: Verify declared chassis corrections and support-loss admission
         run: python verification/cots/run_tranche_03.py --output /tmp/cots-corrections.json
+      - name: Check committed website evidence bindings
+        run: python verification/cots/export_site_evidence.py --output /tmp/cots-site-evidence.json
       - name: Rebuild corrected CAD exchange
         run: python cad/scripts/build_cots_revision.py --output /tmp/cots-cad-revision
       - name: Upload generated COTS artifacts
@@ -173,6 +175,7 @@ jobs:
             /tmp/cots-robustness.json
             /tmp/cots-geometry.json
             /tmp/cots-corrections.json
+            /tmp/cots-site-evidence.json
             /tmp/cots-cad/
             /tmp/cots-cad-revision/
           retention-days: 30

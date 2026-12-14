@@ -173,3 +173,33 @@ def test_report_keeps_rejections_visible_and_baseline_hashes():
     assert loss["verdict"] == "CLOSED_UNDER_TESTED_SPECIFICATION"
     assert not report["hardware_validated"] and not geometry["fabrication_released"]
     assert geometry["unique_overlapping_pairs"] > 0 and not geometry["all_modeled_solids_clear"]
+
+
+@pytest.mark.parametrize('field', ['operator', 'fixture_id', 'actuator_serial', 'driver_revision', 'firmware_revision', 'calibration_record'])
+@pytest.mark.parametrize('value', ['   ', True, 17, ['claimed provenance'], {'unverified': 'value'}])
+def test_provenance_requires_nonblank_text(bench, valid_record, field, value):
+    valid_record[1][field] = value
+    result = bench.evaluate_record(write_record(bench, valid_record))
+    assert result['status'] in ('REJECTED', 'SOURCE-GATED')
+    assert not result['hardware_validated']
+
+
+@pytest.mark.parametrize('value', [' ', True, ['supplier'], {'supplier': 'claimed'}])
+def test_supplier_reference_requires_nonblank_text(bench, valid_record, value):
+    valid_record[1]['temperature_limit_sources']['motor_case_temp_c'] = value
+    result = bench.evaluate_record(write_record(bench, valid_record))
+    assert result['status'] in ('REJECTED', 'SOURCE-GATED')
+
+
+def test_boolean_temperature_limit_is_not_numeric(bench, valid_record):
+    valid_record[1]['temperature_limits_c']['motor_case_temp_c'] = True
+    for row in valid_record[2]:
+        row['motor_case_temp_c'] = 0.0
+    assert bench.evaluate_record(write_record(bench, valid_record))['status'] == 'REJECTED'
+
+
+def test_duplicate_manifest_keys_cannot_replace_provenance(bench, valid_record):
+    path = write_record(bench, valid_record)
+    text = path.read_text()
+    path.write_text(text[:-1] + ', "dataset_origin": "measured"}')
+    assert bench.evaluate_record(path)['status'] == 'REJECTED'
