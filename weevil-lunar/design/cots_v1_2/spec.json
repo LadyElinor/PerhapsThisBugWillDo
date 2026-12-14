@@ -1,0 +1,21 @@
+{
+  "id":"WEEVIL-COTS-1.2-G",
+  "scope":"Landing-guide packaging candidate only. No preload, support credit or hardware release.",
+  "source":"verification/cots/tranche_03/results.json",
+  "source_sha256":"04e18d39c9e23273248cab551adce1d3e3834efd77fe2a73fed05db0c12ae89a",
+  "centers_mm":[[-270,-145],[-270,145],[270,-145],[270,145]],
+  "shoe_size_mm":[65,55,10],
+  "sleeve_outer_inner_mm":[36,32],
+  "sleeve_z_mm":[110,205],
+  "stem_outer_inner_mm":[30,26],
+  "stem_z_mm":[80,175],
+  "bush_outer_inner_mm":[32,30.2],
+  "bush_z_mm":[[111,123],[160,172]],
+  "assumed_metal_kg_m3":2700,
+  "assumed_bush_kg_m3":1500,
+  "guide_budget_kg_each":0.26,
+  "minimum_reserve_fraction":0.05,
+  "travel_mm":[0,25],
+  "checks":"Four shoes preserved at 70 mm clearance. Positive running gap, two fully engaged bushing envelopes, 5 mm end reserves at full stroke, no new positive-volume intersections against 31 inherited poses using entire axial sweeps. Recheck 60 unresolved pairs. Preserve motor, foot, frame and equipment geometry. Require 98 nominal solids and STEP round trip.",
+  "open":"Guide mount, retention, end stops, impact load path, damper body and linkage, tolerances, actual mass/COM, buckling, wear, structural and dynamic tests."
+}
