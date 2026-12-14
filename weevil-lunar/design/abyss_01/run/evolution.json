@@ -1,0 +1,1373 @@
+{
+  "elites": [
+    [
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        180,
+        8
+      ],
+      [
+        6,
+        230,
+        210,
+        12
+      ],
+      [
+        6,
+        260,
+        210,
+        4
+      ]
+    ],
+    [
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        180,
+        8
+      ],
+      [
+        6,
+        230,
+        210,
+        12
+      ]
+    ],
+    [
+      [
+        6,
+        290,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        290,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ]
+    ],
+    [
+      [
+        6,
+        290,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        290,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ]
+    ],
+    [
+      [
+        6,
+        290,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        290,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ]
+    ],
+    [
+      [
+        6,
+        290,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        290,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ]
+    ],
+    [
+      [
+        6,
+        290,
+        210,
+        8
+      ],
+      [
+        6,
+        260,
+        210,
+        8
+      ],
+      [
+        6,
+        290,
+        210,
+        10
+      ],
+      [
+        6,
+        260,
+        210,
+        10
+      ]
+    ]
+  ],
+  "winner": [
+    6,
+    290,
+    210,
+    8
+  ],
+  "visited": [
+    {
+      "gene": [
+        3,
+        260,
+        180,
+        8
+      ],
+      "kg": 53.965,
+      "peak_N": 478.6527,
+      "peak_accepted_N": 294.5025,
+      "nominal": {
+        "pass": 14,
+        "margin": 56,
+        "unloaded": 0,
+        "overload": 182
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 994,
+      "generation": 0
+    },
+    {
+      "gene": [
+        4,
+        260,
+        180,
+        8
+      ],
+      "kg": 54.615,
+      "peak_N": 497.1193,
+      "peak_accepted_N": 295.6039,
+      "nominal": {
+        "pass": 292,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 32
+      },
+      "loss": {
+        "pass": 36,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 180
+      },
+      "total": 1620,
+      "rejected": 1292,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        260,
+        180,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 356.5365,
+      "peak_accepted_N": 299.8247,
+      "nominal": {
+        "pass": 464,
+        "margin": 0,
+        "unloaded": 4
+      },
+      "loss": {
+        "pass": 2088,
+        "margin": 120,
+        "unloaded": 516,
+        "overload": 56,
+        "travel": 0,
+        "tilt": 28
+      },
+      "total": 3276,
+      "rejected": 724,
+      "generation": 0
+    },
+    {
+      "gene": [
+        8,
+        260,
+        180,
+        8
+      ],
+      "kg": 57.215,
+      "peak_N": 274.837,
+      "peak_accepted_N": 250.4268,
+      "nominal": {
+        "pass": 520,
+        "margin": 0,
+        "unloaded": 92
+      },
+      "loss": {
+        "pass": 3868,
+        "margin": 0,
+        "unloaded": 1028
+      },
+      "total": 5508,
+      "rejected": 1120,
+      "generation": 0
+    },
+    {
+      "gene": [
+        8,
+        230,
+        150,
+        12
+      ],
+      "kg": 57.215,
+      "peak_N": 309.0646,
+      "peak_accepted_N": 278.9734,
+      "nominal": {
+        "pass": 348,
+        "margin": 0,
+        "unloaded": 264
+      },
+      "loss": {
+        "pass": 3116,
+        "margin": 0,
+        "unloaded": 1780
+      },
+      "total": 5508,
+      "rejected": 2044,
+      "generation": 0
+    },
+    {
+      "gene": [
+        3,
+        230,
+        120,
+        8
+      ],
+      "kg": 53.965,
+      "peak_N": 491.4043,
+      "peak_accepted_N": 283.1987,
+      "nominal": {
+        "pass": 14,
+        "margin": 168,
+        "unloaded": 0,
+        "overload": 70
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 994,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        230,
+        210,
+        12
+      ],
+      "kg": 55.915,
+      "peak_N": 368.5347,
+      "peak_accepted_N": 299.3833,
+      "nominal": {
+        "pass": 424,
+        "margin": 0,
+        "unloaded": 44
+      },
+      "loss": {
+        "pass": 1972,
+        "margin": 156,
+        "unloaded": 556,
+        "overload": 124
+      },
+      "total": 3276,
+      "rejected": 880,
+      "generation": 0
+    },
+    {
+      "gene": [
+        8,
+        200,
+        180,
+        10
+      ],
+      "kg": 57.215,
+      "peak_N": 296.4293,
+      "peak_accepted_N": 271.4335,
+      "nominal": {
+        "pass": 388,
+        "margin": 0,
+        "unloaded": 224
+      },
+      "loss": {
+        "pass": 3348,
+        "margin": 0,
+        "unloaded": 1548
+      },
+      "total": 5508,
+      "rejected": 1772,
+      "generation": 0
+    },
+    {
+      "gene": [
+        8,
+        260,
+        120,
+        6
+      ],
+      "kg": 57.215,
+      "peak_N": 284.9963,
+      "peak_accepted_N": 256.1062,
+      "nominal": {
+        "pass": 484,
+        "margin": 0,
+        "unloaded": 128
+      },
+      "loss": {
+        "pass": 3572,
+        "margin": 0,
+        "unloaded": 1116,
+        "overload": 0,
+        "travel": 0,
+        "tilt": 208
+      },
+      "total": 5508,
+      "rejected": 1452,
+      "generation": 0
+    },
+    {
+      "gene": [
+        4,
+        230,
+        120,
+        6
+      ],
+      "kg": 54.615,
+      "peak_N": 551.7508,
+      "peak_accepted_N": 293.7222,
+      "nominal": {
+        "pass": 172,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 88,
+        "travel": 0,
+        "tilt": 64
+      },
+      "loss": {
+        "pass": 64,
+        "margin": 1116,
+        "unloaded": 0,
+        "overload": 108,
+        "travel": 0,
+        "tilt": 8
+      },
+      "total": 1620,
+      "rejected": 1384,
+      "generation": 0
+    },
+    {
+      "gene": [
+        4,
+        290,
+        180,
+        8
+      ],
+      "kg": 54.615,
+      "peak_N": 497.0497,
+      "peak_accepted_N": 297.3135,
+      "nominal": {
+        "pass": 308,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 16
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 216
+      },
+      "total": 1620,
+      "rejected": 1312,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        230,
+        210,
+        4
+      ],
+      "kg": 55.915,
+      "peak_N": 335.1115,
+      "peak_accepted_N": 199.215,
+      "nominal": {
+        "pass": 384,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 84
+      },
+      "loss": {
+        "pass": 620,
+        "margin": 156,
+        "unloaded": 500,
+        "overload": 8,
+        "travel": 1524
+      },
+      "total": 3276,
+      "rejected": 2272,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        260,
+        210,
+        4
+      ],
+      "kg": 55.915,
+      "peak_N": 330.7475,
+      "peak_accepted_N": 199.5979,
+      "nominal": {
+        "pass": 404,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 64
+      },
+      "loss": {
+        "pass": 616,
+        "margin": 104,
+        "unloaded": 520,
+        "overload": 0,
+        "travel": 1568
+      },
+      "total": 3276,
+      "rejected": 2256,
+      "generation": 0
+    },
+    {
+      "gene": [
+        4,
+        230,
+        210,
+        4
+      ],
+      "kg": 54.615,
+      "peak_N": 484.5974,
+      "peak_accepted_N": 0.0,
+      "nominal": {
+        "pass": 0,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 324
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 180,
+        "travel": 36
+      },
+      "total": 1620,
+      "rejected": 1620,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        260,
+        210,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 347.7497,
+      "peak_accepted_N": 298.7499,
+      "nominal": {
+        "pass": 468
+      },
+      "loss": {
+        "pass": 2140,
+        "margin": 104,
+        "unloaded": 520,
+        "overload": 28,
+        "travel": 0,
+        "tilt": 16
+      },
+      "total": 3276,
+      "rejected": 668,
+      "generation": 0
+    },
+    {
+      "gene": [
+        6,
+        260,
+        210,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 355.9446,
+      "peak_accepted_N": 297.134,
+      "nominal": {
+        "pass": 460,
+        "margin": 0,
+        "unloaded": 8
+      },
+      "loss": {
+        "pass": 2120,
+        "margin": 104,
+        "unloaded": 528,
+        "overload": 56
+      },
+      "total": 3276,
+      "rejected": 696,
+      "generation": 1
+    },
+    {
+      "gene": [
+        6,
+        260,
+        120,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 391.103,
+      "peak_accepted_N": 298.0996,
+      "nominal": {
+        "pass": 424,
+        "margin": 0,
+        "unloaded": 44
+      },
+      "loss": {
+        "pass": 1712,
+        "margin": 260,
+        "unloaded": 472,
+        "overload": 156,
+        "travel": 0,
+        "tilt": 208
+      },
+      "total": 3276,
+      "rejected": 1140,
+      "generation": 1
+    },
+    {
+      "gene": [
+        6,
+        260,
+        180,
+        4
+      ],
+      "kg": 55.915,
+      "peak_N": 339.3985,
+      "peak_accepted_N": 199.9929,
+      "nominal": {
+        "pass": 396,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 72
+      },
+      "loss": {
+        "pass": 624,
+        "margin": 104,
+        "unloaded": 524,
+        "overload": 4,
+        "travel": 1552
+      },
+      "total": 3276,
+      "rejected": 2256,
+      "generation": 1
+    },
+    {
+      "gene": [
+        6,
+        200,
+        210,
+        4
+      ],
+      "kg": 55.915,
+      "peak_N": 340.7762,
+      "peak_accepted_N": 199.9267,
+      "nominal": {
+        "pass": 348,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 112,
+        "tilt": 8
+      },
+      "loss": {
+        "pass": 580,
+        "margin": 208,
+        "unloaded": 504,
+        "overload": 20,
+        "travel": 1496
+      },
+      "total": 3276,
+      "rejected": 2348,
+      "generation": 1
+    },
+    {
+      "gene": [
+        4,
+        260,
+        210,
+        4
+      ],
+      "kg": 54.615,
+      "peak_N": 476.5465,
+      "peak_accepted_N": 0.0,
+      "nominal": {
+        "pass": 0,
+        "margin": 0,
+        "unloaded": 0,
+        "overload": 0,
+        "travel": 324
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 180,
+        "travel": 36
+      },
+      "total": 1620,
+      "rejected": 1620,
+      "generation": 1
+    },
+    {
+      "gene": [
+        3,
+        260,
+        210,
+        4
+      ],
+      "kg": 53.965,
+      "peak_N": 477.7439,
+      "peak_accepted_N": 0.0,
+      "nominal": {
+        "pass": 0,
+        "margin": 28,
+        "unloaded": 0,
+        "overload": 196,
+        "travel": 28
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 1008,
+      "generation": 1
+    },
+    {
+      "gene": [
+        6,
+        290,
+        210,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 352.4105,
+      "peak_accepted_N": 298.6429,
+      "nominal": {
+        "pass": 464,
+        "margin": 0,
+        "unloaded": 4
+      },
+      "loss": {
+        "pass": 2132,
+        "margin": 0,
+        "unloaded": 636,
+        "overload": 40
+      },
+      "total": 3276,
+      "rejected": 680,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        260,
+        180,
+        12
+      ],
+      "kg": 55.915,
+      "peak_N": 372.902,
+      "peak_accepted_N": 299.5493,
+      "nominal": {
+        "pass": 424,
+        "margin": 0,
+        "unloaded": 44
+      },
+      "loss": {
+        "pass": 1984,
+        "margin": 152,
+        "unloaded": 536,
+        "overload": 136
+      },
+      "total": 3276,
+      "rejected": 868,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        290,
+        210,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 344.2269,
+      "peak_accepted_N": 297.9866,
+      "nominal": {
+        "pass": 468
+      },
+      "loss": {
+        "pass": 2184,
+        "margin": 0,
+        "unloaded": 592,
+        "overload": 32
+      },
+      "total": 3276,
+      "rejected": 624,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        260,
+        210,
+        12
+      ],
+      "kg": 55.915,
+      "peak_N": 364.0712,
+      "peak_accepted_N": 298.3352,
+      "nominal": {
+        "pass": 436,
+        "margin": 0,
+        "unloaded": 32
+      },
+      "loss": {
+        "pass": 2032,
+        "margin": 104,
+        "unloaded": 572,
+        "overload": 100
+      },
+      "total": 3276,
+      "rejected": 808,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        230,
+        180,
+        12
+      ],
+      "kg": 55.915,
+      "peak_N": 377.3624,
+      "peak_accepted_N": 299.7216,
+      "nominal": {
+        "pass": 424,
+        "margin": 0,
+        "unloaded": 44
+      },
+      "loss": {
+        "pass": 1972,
+        "margin": 156,
+        "unloaded": 552,
+        "overload": 128
+      },
+      "total": 3276,
+      "rejected": 880,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        230,
+        210,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 360.3984,
+      "peak_accepted_N": 299.6277,
+      "nominal": {
+        "pass": 448,
+        "margin": 0,
+        "unloaded": 20
+      },
+      "loss": {
+        "pass": 2064,
+        "margin": 156,
+        "unloaded": 516,
+        "overload": 72
+      },
+      "total": 3276,
+      "rejected": 764,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        230,
+        210,
+        6
+      ],
+      "kg": 55.915,
+      "peak_N": 343.8323,
+      "peak_accepted_N": 298.5037,
+      "nominal": {
+        "pass": 468
+      },
+      "loss": {
+        "pass": 2020,
+        "margin": 156,
+        "unloaded": 500,
+        "overload": 8,
+        "travel": 0,
+        "tilt": 124
+      },
+      "total": 3276,
+      "rejected": 788,
+      "generation": 2
+    },
+    {
+      "gene": [
+        4,
+        260,
+        210,
+        8
+      ],
+      "kg": 54.615,
+      "peak_N": 480.6604,
+      "peak_accepted_N": 298.5639,
+      "nominal": {
+        "pass": 324
+      },
+      "loss": {
+        "pass": 36,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 180
+      },
+      "total": 1620,
+      "rejected": 1260,
+      "generation": 2
+    },
+    {
+      "gene": [
+        6,
+        260,
+        210,
+        6
+      ],
+      "kg": 55.915,
+      "peak_N": 339.4183,
+      "peak_accepted_N": 299.5436,
+      "nominal": {
+        "pass": 468
+      },
+      "loss": {
+        "pass": 2104,
+        "margin": 104,
+        "unloaded": 528,
+        "overload": 8,
+        "travel": 0,
+        "tilt": 64
+      },
+      "total": 3276,
+      "rejected": 704,
+      "generation": 2
+    },
+    {
+      "gene": [
+        8,
+        290,
+        210,
+        10
+      ],
+      "kg": 57.215,
+      "peak_N": 275.613,
+      "peak_accepted_N": 254.3886,
+      "nominal": {
+        "pass": 484,
+        "margin": 0,
+        "unloaded": 128
+      },
+      "loss": {
+        "pass": 3808,
+        "margin": 0,
+        "unloaded": 1088
+      },
+      "total": 5508,
+      "rejected": 1216,
+      "generation": 3
+    },
+    {
+      "gene": [
+        6,
+        260,
+        150,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 369.7463,
+      "peak_accepted_N": 298.4129,
+      "nominal": {
+        "pass": 452,
+        "margin": 0,
+        "unloaded": 16
+      },
+      "loss": {
+        "pass": 1988,
+        "margin": 156,
+        "unloaded": 504,
+        "overload": 88,
+        "travel": 0,
+        "tilt": 72
+      },
+      "total": 3276,
+      "rejected": 836,
+      "generation": 3
+    },
+    {
+      "gene": [
+        6,
+        200,
+        210,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 366.1843,
+      "peak_accepted_N": 299.8737,
+      "nominal": {
+        "pass": 432,
+        "margin": 0,
+        "unloaded": 36
+      },
+      "loss": {
+        "pass": 1980,
+        "margin": 208,
+        "unloaded": 524,
+        "overload": 84,
+        "travel": 0,
+        "tilt": 12
+      },
+      "total": 3276,
+      "rejected": 864,
+      "generation": 3
+    },
+    {
+      "gene": [
+        6,
+        230,
+        210,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 352.1886,
+      "peak_accepted_N": 299.6118,
+      "nominal": {
+        "pass": 464,
+        "margin": 0,
+        "unloaded": 4
+      },
+      "loss": {
+        "pass": 2096,
+        "margin": 156,
+        "unloaded": 512,
+        "overload": 24,
+        "travel": 0,
+        "tilt": 20
+      },
+      "total": 3276,
+      "rejected": 716,
+      "generation": 3
+    },
+    {
+      "gene": [
+        4,
+        290,
+        210,
+        10
+      ],
+      "kg": 54.615,
+      "peak_N": 481.445,
+      "peak_accepted_N": 299.0622,
+      "nominal": {
+        "pass": 324
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 1080,
+        "unloaded": 0,
+        "overload": 216
+      },
+      "total": 1620,
+      "rejected": 1296,
+      "generation": 3
+    },
+    {
+      "gene": [
+        6,
+        290,
+        210,
+        12
+      ],
+      "kg": 55.915,
+      "peak_N": 360.5295,
+      "peak_accepted_N": 299.9108,
+      "nominal": {
+        "pass": 440,
+        "margin": 0,
+        "unloaded": 28
+      },
+      "loss": {
+        "pass": 2076,
+        "margin": 0,
+        "unloaded": 660,
+        "overload": 72
+      },
+      "total": 3276,
+      "rejected": 760,
+      "generation": 3
+    },
+    {
+      "gene": [
+        6,
+        200,
+        210,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 357.9545,
+      "peak_accepted_N": 299.9896,
+      "nominal": {
+        "pass": 452,
+        "margin": 0,
+        "unloaded": 16
+      },
+      "loss": {
+        "pass": 2008,
+        "margin": 208,
+        "unloaded": 508,
+        "overload": 52,
+        "travel": 0,
+        "tilt": 32
+      },
+      "total": 3276,
+      "rejected": 816,
+      "generation": 3
+    },
+    {
+      "gene": [
+        3,
+        260,
+        210,
+        10
+      ],
+      "kg": 53.965,
+      "peak_N": 478.8171,
+      "peak_accepted_N": 294.4795,
+      "nominal": {
+        "pass": 28,
+        "margin": 28,
+        "unloaded": 0,
+        "overload": 196
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 980,
+      "generation": 3
+    },
+    {
+      "gene": [
+        3,
+        290,
+        210,
+        10
+      ],
+      "kg": 53.965,
+      "peak_N": 468.7199,
+      "peak_accepted_N": 293.08,
+      "nominal": {
+        "pass": 14,
+        "margin": 28,
+        "unloaded": 0,
+        "overload": 210
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 994,
+      "generation": 4
+    },
+    {
+      "gene": [
+        3,
+        260,
+        210,
+        8
+      ],
+      "kg": 53.965,
+      "peak_N": 478.6375,
+      "peak_accepted_N": 294.5025,
+      "nominal": {
+        "pass": 28,
+        "margin": 28,
+        "unloaded": 0,
+        "overload": 196
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 980,
+      "generation": 4
+    },
+    {
+      "gene": [
+        6,
+        260,
+        180,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 364.7581,
+      "peak_accepted_N": 299.4258,
+      "nominal": {
+        "pass": 452,
+        "margin": 0,
+        "unloaded": 16
+      },
+      "loss": {
+        "pass": 2076,
+        "margin": 144,
+        "unloaded": 516,
+        "overload": 72
+      },
+      "total": 3276,
+      "rejected": 748,
+      "generation": 4
+    },
+    {
+      "gene": [
+        6,
+        260,
+        120,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 399.4443,
+      "peak_accepted_N": 299.543,
+      "nominal": {
+        "pass": 412,
+        "margin": 0,
+        "unloaded": 56
+      },
+      "loss": {
+        "pass": 1792,
+        "margin": 260,
+        "unloaded": 504,
+        "overload": 180,
+        "travel": 0,
+        "tilt": 72
+      },
+      "total": 3276,
+      "rejected": 1072,
+      "generation": 4
+    },
+    {
+      "gene": [
+        6,
+        290,
+        150,
+        8
+      ],
+      "kg": 55.915,
+      "peak_N": 367.3452,
+      "peak_accepted_N": 299.2283,
+      "nominal": {
+        "pass": 456,
+        "margin": 0,
+        "unloaded": 12
+      },
+      "loss": {
+        "pass": 2036,
+        "margin": 156,
+        "unloaded": 480,
+        "overload": 80,
+        "travel": 0,
+        "tilt": 56
+      },
+      "total": 3276,
+      "rejected": 784,
+      "generation": 5
+    },
+    {
+      "gene": [
+        6,
+        290,
+        120,
+        10
+      ],
+      "kg": 55.915,
+      "peak_N": 397.0443,
+      "peak_accepted_N": 296.3016,
+      "nominal": {
+        "pass": 412,
+        "margin": 0,
+        "unloaded": 56
+      },
+      "loss": {
+        "pass": 1820,
+        "margin": 156,
+        "unloaded": 600,
+        "overload": 164,
+        "travel": 0,
+        "tilt": 68
+      },
+      "total": 3276,
+      "rejected": 1044,
+      "generation": 5
+    },
+    {
+      "gene": [
+        3,
+        290,
+        210,
+        8
+      ],
+      "kg": 53.965,
+      "peak_N": 468.5661,
+      "peak_accepted_N": 293.1082,
+      "nominal": {
+        "pass": 14,
+        "margin": 28,
+        "unloaded": 0,
+        "overload": 210
+      },
+      "loss": {
+        "pass": 0,
+        "margin": 756
+      },
+      "total": 1008,
+      "rejected": 994,
+      "generation": 5
+    },
+    {
+      "gene": [
+        8,
+        260,
+        210,
+        8
+      ],
+      "kg": 57.215,
+      "peak_N": 268.8817,
+      "peak_accepted_N": 245.0853,
+      "nominal": {
+        "pass": 524,
+        "margin": 0,
+        "unloaded": 88
+      },
+      "loss": {
+        "pass": 3944,
+        "margin": 0,
+        "unloaded": 952
+      },
+      "total": 5508,
+      "rejected": 1040,
+      "generation": 6
+    }
+  ]
+}
