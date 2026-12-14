@@ -1,0 +1,58 @@
+{
+  "id": "Mobility trade 01",
+  "parent": "a77a3aeb24672f81e2886453a56b2feb9f1b99ad",
+  "inputs": {
+    "verification/cots/screen_support_pair.py": "c538e5b450dbe9bcfce5b472128c9cbf92622d04b831dbf5b785abb721017024",
+    "design/support_pair_01/run/cases.csv": "9ebd9458d305585030c015cf8683c65d03b797e1093d37e44e951b41d40dbd16",
+    "design/cots_v1_2/spec.json": "b684189c31b6760d0117a7e383870d17e03703e85fb93c0ec8063f7acaf10518",
+    "design/support_pair_01/spec.json": "f0f713bae0119f074124a6ae4c764b6d4b6ae95bd9dd5cdf9fc7ecd2eb72a476"
+  },
+  "common": "Use support_pair_01 frozen inputs and exact reference verdicts. Same 60 kg, 1.3x Earth, COM box, flat plus eight headings at 5 deg, friction, pad COP, normal, torque, margin. Each supporting element individually lost, including rollers. No post-loss pose change. Forces may redistribute. No ground support credit from catches.",
+  "walking": "5 samples per wave phase. Retain lengths, original leg IDs in six-leg reference. Four-leg variant keeps original legs 1,3,4,6; wave original order filtered. Eight-leg variant uses 4 hips per side at x=270,90,-90,-270 mm, y=+/-260 mm; azimuth 60,90,90,120 mirrored; alternate diagonally. Check limb reach, 400 mm arm and 20 mm pad separation separately. Statics diagnostic even for mass or clearance failures.",
+  "eight_order_zero_based": [
+    0,
+    4,
+    1,
+    5,
+    2,
+    6,
+    3,
+    7
+  ],
+  "rollers": "Compare 6 or 4 walking legs with 4 separate vertical-only rolling contacts at x +/-220, y +/-110 mm. Compare fixed 100 N each surviving, or independently variable 20-200 N (optimistic only). No friction, traction, or moment from rollers. Equivalent at ankle plane. Retain separate unloaded guides.",
+  "roller_xy_m": [
+    [
+      0.22,
+      0.11
+    ],
+    [
+      0.22,
+      -0.11
+    ],
+    [
+      -0.22,
+      0.11
+    ],
+    [
+      -0.22,
+      -0.11
+    ]
+  ],
+  "fixed_n": 100,
+  "independent_n": [
+    20,
+    200
+  ],
+  "wheels": "Six grounded braked wheels on original legs in neutral pose. Also check removing yaw drives, locking at neutral via rigid brackets, no credit for reduced leg gravity. Same statics, separate mass. Wheel radius 55 mm, add wheel mass minus removed pad mass to ankle gravity proxy. Forward straight wheels with individual brakes; model ground forces at z=0, no ground moments, audit joint torques to contact and axle brake demand. Each survivor at least 20 N. Compare 3 Nm brake and free-rolling 0 Nm. No swing or drive dynamics; n=1 pose only.",
+  "brake_nm": [
+    3,
+    0
+  ],
+  "wheel_min_n": 20,
+  "budgets": "Start from 56.775 kg including guides. Use BOM for removed axes, pads, sensing. Keep chassis, tube stock, control, cable, power, LAND. Add two complete legs using BOM plus 0.4 kg tubes minimum; exclude new infrastructure. Hypothetical complete module targets including mounts, drive, wiring where needed. Test 3 kg reserve. No parts claims.",
+  "roller_kg": 0.75,
+  "wheel_kg": 0.8,
+  "yaw_replacement_kg": 0.25,
+  "additional_tubes_kg": 0.4,
+  "decision": "Exploratory only. Reject as specified on any sampled failure or budget miss. Scope passes to tested mode only. No release, no modified baseline, no credit for passive force regulation, walking on wheels, power-off holding or dynamic recovery. Record per-case verdicts, controls and mass break-evens. No post-score tuning."
+}
