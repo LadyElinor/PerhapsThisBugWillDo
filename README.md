@@ -10,6 +10,10 @@ is a separate research track; its traction gains do not qualify this rover.
 
 The [COTS-1.2-G landing guide candidate](weevil-lunar/design/cots_v1_2/README.md) models the 25 mm stroke and budgets 56.775 kg. It is a packaging study only. The [preloaded roller alternative](weevil-lunar/design/support_pair_01/README.md) still fails 1,080 leg-loss cases and the reserve requirement; it is rejected.
 
+## Abyss 05 · fiddler crab morphology
+
+[Explore the limb study](weevil-lunar/design/abyss_05/README.md). Compare six and eight support geometries and terminal-contact tradeoffs. The eight-contact case improves the sampled loss matrix but does not pass all cases or establish mass feasibility. Hardware gates remain unchanged.
+
 ## Abyss 04 · predictive traverse
 
 [Run the temporal prediction lab](weevil-lunar/design/abyss_04/README.md). Roll-JEPA inspires a shared action-conditioned transition; explicit geometry and wheel-load predictions guide the simulated preview. Fault residuals trigger hold and replan. No learned model or hardware release.
