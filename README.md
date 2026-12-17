@@ -10,6 +10,10 @@ is a separate research track; its traction gains do not qualify this rover.
 
 The [COTS-1.2-G landing guide candidate](weevil-lunar/design/cots_v1_2/README.md) models the 25 mm stroke and budgets 56.775 kg. It is a packaging study only. The [preloaded roller alternative](weevil-lunar/design/support_pair_01/README.md) still fails 1,080 leg-loss cases and the reserve requirement; it is rejected.
 
+## Abyss 04 · predictive traverse
+
+[Run the temporal prediction lab](weevil-lunar/design/abyss_04/README.md). Roll-JEPA inspires a shared action-conditioned transition; explicit geometry and wheel-load predictions guide the simulated preview. Fault residuals trigger hold and replan. No learned model or hardware release.
+
 ## Abyss 03 · panoramic sensing
 
 [Run the 360° camera study](weevil-lunar/design/abyss_03/README.md). A centered 800 mm virtual eye cleared 17 of 18 CAD sightlines. Hidden compliance changed simulated loads without changing the image. Keep force sensing; this is a simulation study only.

@@ -1,0 +1,96 @@
+{
+  "model": "Abyss 04 explicit simulation baseline",
+  "limits": {
+    "grade": 5,
+    "normalMin": 20,
+    "normalMax": 300,
+    "loadFactor": 1.3,
+    "travel": 0.025,
+    "clearance": 0.72,
+    "forceResidual": 20,
+    "poseResidual": 0.025,
+    "dt": 1,
+    "mass": 60,
+    "auxW": 110,
+    "rolling": 0.04,
+    "efficiency": 0.7
+  },
+  "cases": [
+    {
+      "area": 0,
+      "prefix": 3,
+      "auto": "straight",
+      "autoPrefix": 3,
+      "first": "executed",
+      "forceMAE": 0.210695,
+      "persistenceMAE": 2.398717
+    },
+    {
+      "area": 1,
+      "prefix": 0,
+      "auto": "straight",
+      "autoPrefix": 0,
+      "first": "Grade exceeds 5°",
+      "forceMAE": null,
+      "persistenceMAE": null
+    },
+    {
+      "area": 2,
+      "prefix": 0,
+      "auto": "straight",
+      "autoPrefix": 0,
+      "first": "Grade exceeds 5°",
+      "forceMAE": null,
+      "persistenceMAE": null
+    },
+    {
+      "area": 3,
+      "prefix": 0,
+      "auto": "straight",
+      "autoPrefix": 0,
+      "first": "Grade exceeds 5°",
+      "forceMAE": null,
+      "persistenceMAE": null
+    }
+  ],
+  "results": {
+    "none": {
+      "executed": true,
+      "hold": false,
+      "reason": null,
+      "error": 0.210695,
+      "persistence": 2.398717,
+      "poseError": 0
+    },
+    "soft": {
+      "executed": true,
+      "hold": true,
+      "reason": "Prediction residual · hold and inspect",
+      "error": 33.868576,
+      "persistence": 32.090034,
+      "poseError": 0,
+      "afterReplanMAE": 0.108005
+    },
+    "slip": {
+      "executed": true,
+      "hold": true,
+      "reason": "Prediction residual · hold and inspect",
+      "error": 1.230341,
+      "persistence": 1.155211,
+      "poseError": 0.045,
+      "afterReplanPoseError": 0
+    },
+    "drive": {
+      "executed": false,
+      "hold": true,
+      "reason": "Drive torque lost · simulated halt",
+      "error": null,
+      "persistence": null,
+      "poseError": null
+    }
+  },
+  "blind": {
+    "temporal": "withheld",
+    "nominal": "executed by simulator guard"
+  }
+}

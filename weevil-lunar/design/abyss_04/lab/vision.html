@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panoramic sensing · Lunar Weevil</title><link rel="stylesheet" href="vision.css"></head>
+<body><header><a href="index.html">← Terrain lab</a><a id="predict" href="rollout.html">Predictive traverse</a><span>LUNAR WEEVIL &nbsp; / &nbsp; ABYSS 03</span><button id="save" disabled>Export pair ↓</button></header>
+<main><div class="intro"><div><small>APOLLO 17 &nbsp; / &nbsp; VIRTUAL INSTRUMENT</small><h1>Panoramic sensing</h1></div>
+<div class="controls"><label>Terrain<select id="area"><option>Landing plain</option><option>Shorty crater</option><option>Camelot blocks</option><option>North Massif</option></select></label>
+<label>Camera height<select id="mast"><option value=".8">800 mm · selected</option><option value=".5">500 mm · low</option><option value=".7">700 mm</option><option value="1">1,000 mm</option></select></label></div></div>
+<p id="coords"></p>
+<section><div class="row"><div id="tabs" class="controls" aria-label="Image channel"></div><small id="state" role="status">Tracing rays…</small></div>
+<div class="pair"><figure><figcaption>A &nbsp; / &nbsp; Reference</figcaption><canvas id="a" width="512" height="256" aria-label="Reference panorama. Select a point to track."></canvas></figure>
+<figure><figcaption id="second">B &nbsp; / &nbsp; Virtual camera</figcaption><canvas id="b" width="512" height="256" aria-label="Second panorama"></canvas></figure></div>
+<div id="legend"></div><p id="pick" role="status">Select a point in A to find it in B.</p>
+<div class="bar"><div class="controls"><label>Yaw<select id="turn"><option>0°</option><option selected>30°</option><option>90°</option><option>180°</option></select></label>
+<label>Tilt<select id="tilt"><option>0°</option><option>−15°</option><option>15°</option></select></label>
+<label>Shift right<select id="shift"><option value="0">0 cm · rotation only</option><option value=".12">12 cm</option><option value=".24" selected>24 cm</option><option value=".4">40 cm</option></select></label></div>
+<div class="metrics"><div><strong id="hiddenCount">—</strong><small>Occluded</small></div><div><strong id="near">—</strong><small>Error &lt;2 m</small></div><div><strong id="far">—</strong><small>Error &gt;5 m</small></div></div></div>
+<p>Only the camera moves. Errors show how far a rotation-only estimate misses visible points when the camera also shifts. The full match uses depth and checks for obstacles along each new sightline.</p></section>
+<section><div class="row"><div><small>06 CONTACTS &nbsp; / &nbsp; EARTH GRAVITY</small><h2>What will the wheels carry?</h2></div>
+<div class="controls"><label>Look ahead<select id="ahead"><option value=".1">10 cm</option><option value=".2">20 cm</option><option value=".3" selected>30 cm</option></select></label>
+<label>Hidden stiffness<select id="weak"><option value="-1">All firm</option><option value="0" selected>Soft under L1</option><option value="4">Soft under R2</option></select></label></div></div>
+<p>The camera estimates soil height from A and assumes firm ground. Change the stiffness under one wheel without changing the image. Watch the load shift across the other five.</p>
+<div class="row"><div id="key"><i></i> Predicted &nbsp; <i></i> Simulated · N</div><b id="mae"></b></div>
+<div id="wheel"></div><p id="reason"></p></section>
+<details><summary>Camera search &amp; model limits</summary>
+<p>We screened 90 combinations of wheel reach, camera height and fore–aft position against 86 CAD solids. For the compact 150 mm reach, a centered 800 mm eye saw 6, 5 and 6 wheel-path points at 10, 20 and 30 cm ahead on level ground. At 500 mm it saw 2, 2 and 2. A 175 mm reach matched 17/18 at 700 mm. Both finalists retained their scores on two alternating ±20 mm wheel profiles. No mast, lens housing, structural or mass allowance is included.</p>
+<p>The live view uses the compact mesh held level at local grade height. Patch samples can exist even when the exact center ray is blocked. Apollo-inspired terrain is synthetic; rocks and hardware can obscure views. Each 512 × 256 panorama is a full sphere, centered on the optical axis. Normals are in east, north, up coordinates. Depth is radial distance.</p>
+<p>Loads use vertical springs, a centered 60 kg test mass, 4 kN/m firm and 1 kN/m soft stiffness. This static comparison omits travel limits, traction and dynamics. It does not establish safe motion or soil properties. The geometry test is independent of any learned model.</p>
+<a href="https://github.com/LadyElinor/PerhapsThisBugWillDo/tree/research/mobility-trade-01/weevil-lunar/design/abyss_03">Methods, data &amp; tests ↗</a></details>
+</main><script type="module" src="vision.js"></script></body></html>
