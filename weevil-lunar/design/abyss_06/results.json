@@ -1,0 +1,697 @@
+{
+  "version": "abyss-06-v1",
+  "scope": "analytical synthetic baseline only",
+  "default": {
+    "version": "abyss-06-v1",
+    "parameters": {
+      "alpha": 0.995,
+      "beta": 0.9,
+      "taskWeight": 0.1,
+      "noise": 0.04,
+      "quantum": 0,
+      "targetWeight": 0.1
+    },
+    "fullAccuracy": 0.95,
+    "variants": [
+      {
+        "id": "background",
+        "name": "Background only",
+        "loss": 0.009974999999999956,
+        "cleanControl": 0.5,
+        "control": 0.5000000000000004,
+        "nextAccuracy": 0.5000000000000004,
+        "anchoredScore": 0.05997499999999992,
+        "levels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "id": "task",
+        "name": "Task-preserving",
+        "loss": 0.011775249999999899,
+        "cleanControl": 1,
+        "control": 1,
+        "nextAccuracy": 0.95,
+        "anchoredScore": 0.0167752499999999,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      },
+      {
+        "id": "nuisance",
+        "name": "Equal-loss distractor",
+        "loss": 0.011775249999999899,
+        "cleanControl": 0.5,
+        "control": 0.5000000000000004,
+        "nextAccuracy": 0.5000000000000004,
+        "anchoredScore": 0.06177524999999986,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      }
+    ]
+  },
+  "zeroAnchor": {
+    "version": "abyss-06-v1",
+    "parameters": {
+      "alpha": 0.995,
+      "beta": 0.9,
+      "taskWeight": 0.1,
+      "noise": 0.04,
+      "quantum": 0,
+      "targetWeight": 0
+    },
+    "fullAccuracy": 0.95,
+    "variants": [
+      {
+        "id": "background",
+        "name": "Background only",
+        "loss": 0.009974999999999956,
+        "cleanControl": 0.5,
+        "control": 0.5000000000000004,
+        "nextAccuracy": 0.5000000000000004,
+        "anchoredScore": 0.009974999999999956,
+        "levels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "id": "task",
+        "name": "Task-preserving",
+        "loss": 0.011775249999999899,
+        "cleanControl": 1,
+        "control": 1,
+        "nextAccuracy": 0.95,
+        "anchoredScore": 0.011775249999999899,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      },
+      {
+        "id": "nuisance",
+        "name": "Equal-loss distractor",
+        "loss": 0.011775249999999899,
+        "cleanControl": 0.5,
+        "control": 0.5000000000000004,
+        "nextAccuracy": 0.5000000000000004,
+        "anchoredScore": 0.011775249999999899,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      }
+    ]
+  },
+  "noisy": {
+    "version": "abyss-06-v1",
+    "parameters": {
+      "alpha": 0.995,
+      "beta": 0.9,
+      "taskWeight": 0.1,
+      "noise": 0.5,
+      "quantum": 0,
+      "targetWeight": 0.1
+    },
+    "fullAccuracy": 0.95,
+    "variants": [
+      {
+        "id": "background",
+        "name": "Background only",
+        "loss": 0.009974999999999956,
+        "cleanControl": 0.5,
+        "control": 0.5,
+        "nextAccuracy": 0.5,
+        "anchoredScore": 0.05997499999999996,
+        "levels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "id": "task",
+        "name": "Task-preserving",
+        "loss": 0.011775249999999899,
+        "cleanControl": 1,
+        "control": 0.6000000000000001,
+        "nextAccuracy": 0.5900000000000001,
+        "anchoredScore": 0.05277524999999989,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      },
+      {
+        "id": "nuisance",
+        "name": "Equal-loss distractor",
+        "loss": 0.011775249999999899,
+        "cleanControl": 0.5,
+        "control": 0.5,
+        "nextAccuracy": 0.5,
+        "anchoredScore": 0.0617752499999999,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      }
+    ]
+  },
+  "quantized": {
+    "version": "abyss-06-v1",
+    "parameters": {
+      "alpha": 0.995,
+      "beta": 0.9,
+      "taskWeight": 0.1,
+      "noise": 0,
+      "quantum": 0.5,
+      "targetWeight": 0.1
+    },
+    "fullAccuracy": 0.95,
+    "variants": [
+      {
+        "id": "background",
+        "name": "Background only",
+        "loss": 0.009974999999999956,
+        "cleanControl": 0.5,
+        "control": 0.5,
+        "nextAccuracy": 0.5,
+        "anchoredScore": 0.05997499999999996,
+        "levels": [
+          -1,
+          1
+        ]
+      },
+      {
+        "id": "task",
+        "name": "Task-preserving",
+        "loss": 0.011775249999999899,
+        "cleanControl": 1,
+        "control": 0.5,
+        "nextAccuracy": 0.5,
+        "anchoredScore": 0.0617752499999999,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      },
+      {
+        "id": "nuisance",
+        "name": "Equal-loss distractor",
+        "loss": 0.011775249999999899,
+        "cleanControl": 0.5,
+        "control": 0.5,
+        "nextAccuracy": 0.5,
+        "anchoredScore": 0.0617752499999999,
+        "levels": [
+          -1.09498743710662,
+          -0.89498743710662,
+          0.89498743710662,
+          1.09498743710662
+        ]
+      }
+    ]
+  },
+  "counterfactuals": [
+    {
+      "counterfactual": {
+        "condition": "firm",
+        "sensor": "available",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": {
+          "grade": 2,
+          "relief": 0.012,
+          "normals": [
+            98,
+            98,
+            98,
+            98,
+            98,
+            98
+          ],
+          "poseResidual": 0.005
+        },
+        "screen": {
+          "pass": true,
+          "reasons": [],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": true,
+          "reasons": [],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0.1,
+            "guarded": 0.1,
+            "outcome": "Screened simulated step"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0.2,
+            "guarded": 0.2,
+            "outcome": "Screened simulated step"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0.30000000000000004,
+            "guarded": 0.30000000000000004,
+            "outcome": "Screened simulated step"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0.4,
+            "guarded": 0.4,
+            "outcome": "Screened simulated step"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0.5,
+            "guarded": 0.5,
+            "outcome": "Screened simulated step"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0.6,
+            "guarded": 0.6,
+            "outcome": "Screened simulated step"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    },
+    {
+      "counterfactual": {
+        "condition": "firm",
+        "sensor": "missing",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": null,
+        "screen": {
+          "pass": false,
+          "reasons": [
+            "Incomplete independent observation"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": true,
+          "reasons": [],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0.1,
+            "guarded": 0,
+            "outcome": "Incomplete independent observation"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0.2,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0.30000000000000004,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0.4,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0.5,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0.6,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    },
+    {
+      "counterfactual": {
+        "condition": "weak",
+        "sensor": "available",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": {
+          "grade": 2,
+          "relief": 0.012,
+          "normals": [
+            12,
+            115,
+            115,
+            115,
+            115,
+            116
+          ],
+          "poseResidual": 0.005
+        },
+        "screen": {
+          "pass": false,
+          "reasons": [
+            "Normal load outside screening bounds"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": false,
+          "reasons": [
+            "Normal load outside screening bounds"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Normal load outside screening bounds"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    },
+    {
+      "counterfactual": {
+        "condition": "weak",
+        "sensor": "missing",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": null,
+        "screen": {
+          "pass": false,
+          "reasons": [
+            "Incomplete independent observation"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": false,
+          "reasons": [
+            "Normal load outside screening bounds"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Incomplete independent observation"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    },
+    {
+      "counterfactual": {
+        "condition": "slip",
+        "sensor": "available",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": {
+          "grade": 2,
+          "relief": 0.012,
+          "normals": [
+            98,
+            98,
+            98,
+            98,
+            98,
+            98
+          ],
+          "poseResidual": 0.045
+        },
+        "screen": {
+          "pass": false,
+          "reasons": [
+            "Pose residual exceeds 25 mm"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": false,
+          "reasons": [
+            "Pose residual exceeds 25 mm"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0.055,
+            "guarded": 0,
+            "outcome": "Pose residual exceeds 25 mm"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0.11,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0.165,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0.22,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0.275,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0.33,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    },
+    {
+      "counterfactual": {
+        "condition": "slip",
+        "sensor": "missing",
+        "backgroundCode": 1,
+        "latentWouldAdvance": true,
+        "observed": null,
+        "screen": {
+          "pass": false,
+          "reasons": [
+            "Incomplete independent observation"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "truthForComparison": {
+          "pass": false,
+          "reasons": [
+            "Pose residual exceeds 25 mm"
+          ],
+          "hardwareMotionAllowed": false
+        },
+        "hardwareMotionAllowed": false
+      },
+      "traverse": {
+        "rows": [
+          {
+            "step": 1,
+            "nominal": 0.1,
+            "blind": 0.055,
+            "guarded": 0,
+            "outcome": "Incomplete independent observation"
+          },
+          {
+            "step": 2,
+            "nominal": 0.2,
+            "blind": 0.11,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 3,
+            "nominal": 0.30000000000000004,
+            "blind": 0.165,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 4,
+            "nominal": 0.4,
+            "blind": 0.22,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 5,
+            "nominal": 0.5,
+            "blind": 0.275,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          },
+          {
+            "step": 6,
+            "nominal": 0.6000000000000001,
+            "blind": 0.33,
+            "guarded": 0,
+            "outcome": "Latched hold"
+          }
+        ],
+        "hardwareMotionAllowed": false,
+        "scope": "illustrative residual ledger; not a locomotion or force solver"
+      }
+    }
+  ],
+  "hardwareMotionAllowed": false
+}
